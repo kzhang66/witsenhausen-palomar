@@ -1,0 +1,15 @@
+/- Part of the Lean 4.36 version of the v14 development. -/
+module
+public import WitsBenchmark.BRate
+public import WitsBenchmark.V14SavingPureCheckSum045_F
+
+@[expose] public section
+
+namespace Wits.Gaussian.V14.Saving.Hard.Price.Acc
+set_option maxHeartbeats 300000000
+set_option maxRecDepth 16000
+set_option Elab.async false
+theorem computed_337 : rateOK 521 5754602676005571584 1005 1 2234 395192220484120832362955818361897 := Fast.rate_ok (by decide +kernel)
+theorem pay522 : paidTo 522 := nextLine pay521 ⟨receipt computed_337 (by decide +kernel), receipt computed_337 (by decide +kernel), receipt computed_337 (by decide +kernel)⟩
+
+end Wits.Gaussian.V14.Saving.Hard.Price.Acc

@@ -1,0 +1,123 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "A constructive solution to Witsenhausen's counterexample: the optimal cost at the classical parameters"
+  description: >-
+    Witsenhausen's counterexample is a linear quadratic Gaussian control problem in which two
+    controllers have different information and a nonlinear pair of control laws can outperform every
+    affine pair. At its classical parameters, effort weight k = 0.2 and standard deviation sigma = 5,
+    this formalization determines the optimal cost over all Borel control laws to 24 decimal places,
+    0.166922310095540647682618. It compares every optimal pair with one explicit piecewise
+    polynomial signal. The cost of this signal with its fitted receiver exceeds the optimal cost by
+    less than 9.82e-26, and its two control actions differ from those of every optimal pair by less than
+    1.3e-4 and 1.7e-4 in root mean square. Every right-continuous optimal signal has exactly twelve
+    jumps on [-49.4, 49.4], six on each side of zero, whose locations and heights are enclosed.
+    Uniqueness of the optimal pair is not assumed. This is the second part of the formalization of one
+    paper. The first part, PALOMAR-2026-12-23-000013, treats general parameters.
+  authors:
+    - "Kaiqing Zhang"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Kaiqing Zhang"
+
+classification:
+  arxiv: ["math.OC", "eess.SY"]
+  msc2020: ["93E20", "93A14", "65G20"]
+
+sources:
+  - title: "A Constructive Solution to Witsenhausen's Counterexample"
+    authors:
+      - "GPT-6.3 Astra (OpenAI)"
+      - "Kaiqing Zhang"
+    id: "doi:10.5281/zenodo.25402366"
+    type: "paper"
+    location: "https://github.com/kzhang66/kzhang66.github.io/blob/fa45a5cc616ef5d317e7a691380f3e1f3716d66f/assets/Witsenhausen-Counterexample/main.pdf"
+    relationship: "formalizes"
+    note: >-
+      Preprint, version 14 of December 18, 2026. The compared statements are Theorem 6.1, Eq. (6.3) and
+      the table of jumps in Section 6.3. The formal proof of this part was completed after version 14.
+      Before Theorem 6.1 and in Appendix E, version 14 still says that the Lean proofs of the sharper
+      lower bound, the jump locations and the action estimates assume numerical inequalities and
+      structural bounds. The present proofs have no such assumptions. The first entry, PALOMAR-2026-12-23-000013, treats Sections 2-5 of the same paper.
+    author_endorsement: "participated"
+  - title: "A counterexample in stochastic optimum control"
+    authors:
+      - "Hans S. Witsenhausen"
+    id: "doi:10.1137/0306011"
+    type: "paper"
+    location: "SIAM Journal on Control 6(1):131-147, 1968"
+    relationship: "background"
+    note: >-
+      Introduces the problem, proves that an optimal pair exists and that affine laws need not be
+      optimal.
+related_formalizations:
+  - id: "https://palomar-registry.org/entry?id=PALOMAR-2026-12-23-000013"
+    relationship: "builds-on"
+    note: >-
+      The first entry for the same paper, in the same repository (comparator.json at the root). It compares
+      the numbered results of Sections 2-5. This entry imports its library and uses the same definitions.
+  - id: "https://github.com/kzhang66/kzhang66.github.io/tree/b2321facdb315cb9e37ca30cb1a0485922469a73/assets/Lean"
+    relationship: "builds-on"
+    note: >-
+      The original Lean 4.19 development published with the paper. The modules in WitsBenchmark/ are a port
+      to Lean 4.36, with smaller certificates for the computer-assisted estimates.
+  - id: "https://github.com/Aram-Valafar/witsenhausen-counterexample"
+    relationship: "independent"
+    note: >-
+      Aram Valafar, Global Optimality in Witsenhausen's Counterexample at the Canonical Benchmark.
+      Treats uniqueness, numerical values and jumps at k = 0.2 and sigma = 5.
+
+status:
+  scope: >-
+    The four compared theorems state Theorem 6.1, Eq. (6.3) and the table of jumps in Section 6.3, at
+    k = 0.2 and sigma = 5. The infimum ranges over all Borel control laws with finite cost, and the
+    comparison holds for every optimal pair. The other statements of Section 6 and the numbered results
+    of Appendix E are not part of the comparison. The proof follows the argument of Appendix E, with
+    smaller certificates of its own for the computer-assisted estimates.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["GPT-6.3 Astra (OpenAI)", "Claude Opus 5.6 (Anthropic)", "earlier OpenAI and Anthropic models"]
+      framework: "n/a"
+      tool_setup: >-
+        AI-assisted derivations, proofs, certificate generation and Lean programming, directed by the
+        human author.
+  spend_usd: "not tracked"
+  notes: >-
+    The human author directed the work and is responsible for it.
+
+fidelity:
+  divergences: >-
+    The paper compares the reference signal with an optimal signal t and its fitted receiver. The theorem
+    benchmark_pair allows every receiver h for which the pair is optimal, and the fitted receiver is a
+    special case. Jumps are stated for right-continuous versions, and every optimal signal agrees with
+    one up to a null set. The error bounds in the table of jumps are strict. The value of the optimal
+    cost to 24 decimal places is stated by rounding the optimal cost times 10^24 to the nearest integer. The coefficients
+    of the reference signal are the exact decimals of the file I94.json of the paper, partly written with
+    exponents. The map of a branch to [-1, 1] is written as ((x - l) - (r - x)) / (r - l) in place of
+    (2x - l - r) / (r - l).
+
+review:
+  status: "agent-reviewed"
+  notes: >-
+    Each compared statement was checked against the text of the paper. Two AI agents did this clause by
+    clause, independently of each other. The coefficients of the reference signal are equal to those in
+    the file I94.json, and a separate numerical evaluation of its cost lies in the interval of Eq. (6.3).
+    The project was built from an empty folder, and the comparator accepted the exported proofs with
+    Lean's kernel.
+
+alignment:
+  namespace: "Witsenhausen"
+  statements:
+    - {source: "Equation (6.3)", lean: "Witsenhausen.benchmark_reference", module: "BenchmarkSolution", status: "proved"}
+    - {source: "Theorem 6.1, cost", lean: "Witsenhausen.benchmark_cost", module: "BenchmarkSolution", status: "proved"}
+    - {source: "Theorem 6.1, both actions", lean: "Witsenhausen.benchmark_pair", module: "BenchmarkSolution", status: "proved"}
+    - {source: "Section 6.3, table of jumps", lean: "Witsenhausen.benchmark_jumps", module: "BenchmarkSolution", status: "proved"}
+
+acknowledgements: >-
+  Lean 4, Mathlib and its contributors, and the Palomar registry template.

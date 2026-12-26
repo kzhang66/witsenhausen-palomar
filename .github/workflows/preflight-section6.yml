@@ -1,0 +1,21 @@
+name: Palomar preflight, Section 6
+
+# Runs the registry's own source and metadata checks on the current commit. The full run needs more
+# time than the standard profile allows.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  section-6:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@7bed2344ec58b90a2dd1e6afc738daaee4c937f5
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: 7bed2344ec58b90a2dd1e6afc738daaee4c937f5
+      request_id: section60000
+      mode: preflight
+      execution_profile: palomar-standard-v1
+      options: '{"project_path":"section6","comparator_config_path":"section6/comparator.json","authorization_relationship":"I am a responsible author or maintainer"}'

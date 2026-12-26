@@ -1,0 +1,382 @@
+/- Toolchain port of an existing v14 module; statements unchanged. -/
+module
+public import WitsBenchmark.BWCP47BackLast
+
+@[expose] public section
+
+namespace Wits.Gaussian.V14.Geo.OuterTrial.Calc.BackProof.Rows40Window
+set_option maxHeartbeats 50000000
+set_option maxRecDepth 48000
+set_option Elab.async false
+private theorem winBackLast2_40_146 : Window 40 40 6 146 150 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_40_146
+private theorem winBackLast2_40_151 : Window 40 40 6 151 155 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_40_151
+private theorem winBackLast2_40_156 : Window 40 40 6 156 160 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_40_156
+private theorem winBackLast2_40_161 : Window 40 40 6 161 165 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_40_161
+private theorem winBackLast2_40_166 : Window 40 40 6 166 170 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_40_166
+private theorem winBackLast2_40_171 : Window 40 40 6 171 175 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_40_171
+private theorem winBackLast2_40_176 : Window 40 40 6 176 180 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_40_176
+private theorem winBackLast2_40_181 : Window 40 40 6 181 185 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_40_181
+private theorem winBackLast2_41_146 : Window 41 41 6 146 150 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_41_146
+private theorem winBackLast2_41_151 : Window 41 41 6 151 155 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_41_151
+private theorem winBackLast2_41_156 : Window 41 41 6 156 160 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_41_156
+private theorem winBackLast2_41_161 : Window 41 41 6 161 165 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_41_161
+private theorem winBackLast2_41_166 : Window 41 41 6 166 170 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_41_166
+private theorem winBackLast2_41_171 : Window 41 41 6 171 175 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_41_171
+private theorem winBackLast2_41_176 : Window 41 41 6 176 180 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_41_176
+private theorem winBackLast2_41_181 : Window 41 41 6 181 185 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_41_181
+private theorem winBackLast2_42_146 : Window 42 42 6 146 150 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_42_146
+private theorem winBackLast2_42_151 : Window 42 42 6 151 155 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_42_151
+private theorem winBackLast2_42_156 : Window 42 42 6 156 160 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_42_156
+private theorem winBackLast2_42_161 : Window 42 42 6 161 165 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_42_161
+private theorem winBackLast2_42_166 : Window 42 42 6 166 170 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_42_166
+private theorem winBackLast2_42_171 : Window 42 42 6 171 175 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_42_171
+private theorem winBackLast2_42_176 : Window 42 42 6 176 180 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_42_176
+private theorem winBackLast2_42_181 : Window 42 42 6 181 185 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_42_181
+private theorem winBackLast2_43_146 : Window 43 43 6 146 150 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_43_146
+private theorem winBackLast2_43_151 : Window 43 43 6 151 155 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_43_151
+private theorem winBackLast2_43_156 : Window 43 43 6 156 160 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_43_156
+private theorem winBackLast2_43_161 : Window 43 43 6 161 165 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_43_161
+private theorem winBackLast2_43_166 : Window 43 43 6 166 170 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_43_166
+private theorem winBackLast2_43_171 : Window 43 43 6 171 175 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_43_171
+private theorem winBackLast2_43_176 : Window 43 43 6 176 180 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_43_176
+private theorem winBackLast2_43_181 : Window 43 43 6 181 185 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_43_181
+private theorem winBackLast2_44_146 : Window 44 44 6 146 150 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_44_146
+private theorem winBackLast2_44_151 : Window 44 44 6 151 155 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_44_151
+private theorem winBackLast2_44_156 : Window 44 44 6 156 160 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_44_156
+private theorem winBackLast2_44_161 : Window 44 44 6 161 165 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_44_161
+private theorem winBackLast2_44_166 : Window 44 44 6 166 170 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_44_166
+private theorem winBackLast2_44_171 : Window 44 44 6 171 175 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_44_171
+private theorem winBackLast2_44_176 : Window 44 44 6 176 180 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_44_176
+private theorem winBackLast2_44_181 : Window 44 44 6 181 185 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_44_181
+private theorem winBackLast2_45_146 : Window 45 45 6 146 150 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_45_146
+private theorem winBackLast2_45_151 : Window 45 45 6 151 155 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_45_151
+private theorem winBackLast2_45_156 : Window 45 45 6 156 160 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_45_156
+private theorem winBackLast2_45_161 : Window 45 45 6 161 165 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_45_161
+private theorem winBackLast2_45_166 : Window 45 45 6 166 170 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_45_166
+private theorem winBackLast2_45_171 : Window 45 45 6 171 175 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_45_171
+private theorem winBackLast2_45_176 : Window 45 45 6 176 180 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_45_176
+private theorem winBackLast2_45_181 : Window 45 45 6 181 185 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_45_181
+private theorem winBackLast2_46_146 : Window 46 46 6 146 150 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_46_146
+private theorem winBackLast2_46_151 : Window 46 46 6 151 155 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_46_151
+private theorem winBackLast2_46_156 : Window 46 46 6 156 160 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_46_156
+private theorem winBackLast2_46_161 : Window 46 46 6 161 165 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_46_161
+private theorem winBackLast2_46_166 : Window 46 46 6 166 170 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_46_166
+private theorem winBackLast2_46_171 : Window 46 46 6 171 175 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_46_171
+private theorem winBackLast2_46_176 : Window 46 46 6 176 180 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_46_176
+private theorem winBackLast2_46_181 : Window 46 46 6 181 185 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_46_181
+private theorem winBackLast2_47_146 : Window 47 47 6 146 150 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_47_146
+private theorem winBackLast2_47_151 : Window 47 47 6 151 155 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_47_151
+private theorem winBackLast2_47_156 : Window 47 47 6 156 160 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_47_156
+private theorem winBackLast2_47_161 : Window 47 47 6 161 165 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_47_161
+private theorem winBackLast2_47_166 : Window 47 47 6 166 170 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_47_166
+private theorem winBackLast2_47_171 : Window 47 47 6 171 175 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_47_171
+private theorem winBackLast2_47_176 : Window 47 47 6 176 180 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_47_176
+private theorem winBackLast2_47_181 : Window 47 47 6 181 185 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_47_181
+private theorem winBackLast2_48_146 : Window 48 48 6 146 150 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_48_146
+private theorem winBackLast2_48_151 : Window 48 48 6 151 155 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_48_151
+private theorem winBackLast2_48_156 : Window 48 48 6 156 160 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_48_156
+private theorem winBackLast2_48_161 : Window 48 48 6 161 165 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_48_161
+private theorem winBackLast2_48_166 : Window 48 48 6 166 170 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_48_166
+private theorem winBackLast2_48_171 : Window 48 48 6 171 175 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_48_171
+private theorem winBackLast2_48_176 : Window 48 48 6 176 180 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_48_176
+private theorem winBackLast2_48_181 : Window 48 48 6 181 185 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_48_181
+private theorem winBackLast2_49_146 : Window 49 49 6 146 150 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_49_146
+private theorem winBackLast2_49_151 : Window 49 49 6 151 155 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_49_151
+private theorem winBackLast2_49_156 : Window 49 49 6 156 160 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_49_156
+private theorem winBackLast2_49_161 : Window 49 49 6 161 165 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_49_161
+private theorem winBackLast2_49_166 : Window 49 49 6 166 170 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_49_166
+private theorem winBackLast2_49_171 : Window 49 49 6 171 175 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_49_171
+private theorem winBackLast2_49_176 : Window 49 49 6 176 180 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_49_176
+private theorem winBackLast2_49_181 : Window 49 49 6 181 185 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_49_181
+private theorem winBackLast2_50_146 : Window 50 50 6 146 150 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_50_146
+private theorem winBackLast2_50_151 : Window 50 50 6 151 155 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_50_151
+private theorem winBackLast2_50_156 : Window 50 50 6 156 160 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_50_156
+private theorem winBackLast2_50_161 : Window 50 50 6 161 165 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_50_161
+private theorem winBackLast2_50_166 : Window 50 50 6 166 170 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_50_166
+private theorem winBackLast2_50_171 : Window 50 50 6 171 175 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_50_171
+private theorem winBackLast2_50_176 : Window 50 50 6 176 180 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_50_176
+private theorem winBackLast2_50_181 : Window 50 50 6 181 185 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_50_181
+private theorem winBackLast2_51_146 : Window 51 51 6 146 150 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_51_146
+private theorem winBackLast2_51_151 : Window 51 51 6 151 155 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_51_151
+private theorem winBackLast2_51_156 : Window 51 51 6 156 160 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_51_156
+private theorem winBackLast2_51_161 : Window 51 51 6 161 165 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_51_161
+private theorem winBackLast2_51_166 : Window 51 51 6 166 170 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_51_166
+private theorem winBackLast2_51_171 : Window 51 51 6 171 175 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_51_171
+private theorem winBackLast2_51_176 : Window 51 51 6 176 180 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_51_176
+private theorem winBackLast2_51_181 : Window 51 51 6 181 185 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_51_181
+private theorem winBackLast2_52_146 : Window 52 52 6 146 150 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_52_146
+private theorem winBackLast2_52_151 : Window 52 52 6 151 155 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_52_151
+private theorem winBackLast2_52_156 : Window 52 52 6 156 160 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_52_156
+private theorem winBackLast2_52_161 : Window 52 52 6 161 165 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_52_161
+private theorem winBackLast2_52_166 : Window 52 52 6 166 170 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_52_166
+private theorem winBackLast2_52_171 : Window 52 52 6 171 175 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_52_171
+private theorem winBackLast2_52_176 : Window 52 52 6 176 180 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_52_176
+private theorem winBackLast2_52_181 : Window 52 52 6 181 185 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_52_181
+private theorem winBackLast2_53_146 : Window 53 53 6 146 150 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_53_146
+private theorem winBackLast2_53_151 : Window 53 53 6 151 155 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_53_151
+private theorem winBackLast2_53_156 : Window 53 53 6 156 160 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_53_156
+private theorem winBackLast2_53_161 : Window 53 53 6 161 165 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_53_161
+private theorem winBackLast2_53_166 : Window 53 53 6 166 170 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_53_166
+private theorem winBackLast2_53_171 : Window 53 53 6 171 175 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_53_171
+private theorem winBackLast2_53_176 : Window 53 53 6 176 180 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_53_176
+private theorem winBackLast2_53_181 : Window 53 53 6 181 185 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_53_181
+private theorem winBackLast2_54_146 : Window 54 54 6 146 150 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_54_146
+private theorem winBackLast2_54_151 : Window 54 54 6 151 155 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_54_151
+private theorem winBackLast2_54_156 : Window 54 54 6 156 160 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_54_156
+private theorem winBackLast2_54_161 : Window 54 54 6 161 165 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_54_161
+private theorem winBackLast2_54_166 : Window 54 54 6 166 170 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_54_166
+private theorem winBackLast2_54_171 : Window 54 54 6 171 175 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_54_171
+private theorem winBackLast2_54_176 : Window 54 54 6 176 180 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_54_176
+private theorem winBackLast2_54_181 : Window 54 54 6 181 185 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_54_181
+private theorem winBackLast2_55_146 : Window 55 55 6 146 150 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_55_146
+private theorem winBackLast2_55_151 : Window 55 55 6 151 155 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_55_151
+private theorem winBackLast2_55_156 : Window 55 55 6 156 160 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_55_156
+private theorem winBackLast2_55_161 : Window 55 55 6 161 165 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_55_161
+private theorem winBackLast2_55_166 : Window 55 55 6 166 170 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_55_166
+private theorem winBackLast2_55_171 : Window 55 55 6 171 175 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_55_171
+private theorem winBackLast2_55_176 : Window 55 55 6 176 180 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_55_176
+private theorem winBackLast2_55_181 : Window 55 55 6 181 185 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_55_181
+private theorem winBackLast2_56_146 : Window 56 56 6 146 150 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_56_146
+private theorem winBackLast2_56_151 : Window 56 56 6 151 155 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_56_151
+private theorem winBackLast2_56_156 : Window 56 56 6 156 160 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_56_156
+private theorem winBackLast2_56_161 : Window 56 56 6 161 165 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_56_161
+private theorem winBackLast2_56_166 : Window 56 56 6 166 170 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_56_166
+private theorem winBackLast2_56_171 : Window 56 56 6 171 175 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_56_171
+private theorem winBackLast2_56_176 : Window 56 56 6 176 180 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_56_176
+private theorem winBackLast2_56_181 : Window 56 56 6 181 185 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_56_181
+private theorem winBackLast2_57_146 : Window 57 57 6 146 150 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_57_146
+private theorem winBackLast2_57_151 : Window 57 57 6 151 155 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_57_151
+private theorem winBackLast2_57_156 : Window 57 57 6 156 160 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_57_156
+private theorem winBackLast2_57_161 : Window 57 57 6 161 165 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_57_161
+private theorem winBackLast2_57_166 : Window 57 57 6 166 170 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_57_166
+private theorem winBackLast2_57_171 : Window 57 57 6 171 175 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_57_171
+private theorem winBackLast2_57_176 : Window 57 57 6 176 180 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_57_176
+private theorem winBackLast2_57_181 : Window 57 57 6 181 185 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_57_181
+private theorem winBackLast2_58_146 : Window 58 58 6 146 150 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_58_146
+private theorem winBackLast2_58_151 : Window 58 58 6 151 155 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_58_151
+private theorem winBackLast2_58_156 : Window 58 58 6 156 160 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_58_156
+private theorem winBackLast2_58_161 : Window 58 58 6 161 165 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_58_161
+private theorem winBackLast2_58_166 : Window 58 58 6 166 170 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_58_166
+private theorem winBackLast2_58_171 : Window 58 58 6 171 175 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_58_171
+private theorem winBackLast2_58_176 : Window 58 58 6 176 180 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_58_176
+private theorem winBackLast2_58_181 : Window 58 58 6 181 185 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_58_181
+private theorem winBackLast2_59_146 : Window 59 59 6 146 150 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_59_146
+private theorem winBackLast2_59_151 : Window 59 59 6 151 155 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_59_151
+private theorem winBackLast2_59_156 : Window 59 59 6 156 160 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_59_156
+private theorem winBackLast2_59_161 : Window 59 59 6 161 165 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_59_161
+private theorem winBackLast2_59_166 : Window 59 59 6 166 170 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_59_166
+private theorem winBackLast2_59_171 : Window 59 59 6 171 175 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_59_171
+private theorem winBackLast2_59_176 : Window 59 59 6 176 180 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_59_176
+private theorem winBackLast2_59_181 : Window 59 59 6 181 185 5013 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast2_59_181
+theorem clock2 : Window 40 59 6 146 185 5013 :=
+  (windowS (windowS (windowS (windowS (windowJ (windowJ (windowJ winBackLast2_40_146 winBackLast2_40_151) (windowJ winBackLast2_40_156 winBackLast2_40_161)) (windowJ (windowJ winBackLast2_40_166 winBackLast2_40_171) (windowJ winBackLast2_40_176 winBackLast2_40_181))) (windowJ (windowJ (windowJ winBackLast2_41_146 winBackLast2_41_151) (windowJ winBackLast2_41_156 winBackLast2_41_161)) (windowJ (windowJ winBackLast2_41_166 winBackLast2_41_171) (windowJ winBackLast2_41_176 winBackLast2_41_181)))) (windowS (windowJ (windowJ (windowJ winBackLast2_42_146 winBackLast2_42_151) (windowJ winBackLast2_42_156 winBackLast2_42_161)) (windowJ (windowJ winBackLast2_42_166 winBackLast2_42_171) (windowJ winBackLast2_42_176 winBackLast2_42_181))) (windowS (windowJ (windowJ (windowJ winBackLast2_43_146 winBackLast2_43_151) (windowJ winBackLast2_43_156 winBackLast2_43_161)) (windowJ (windowJ winBackLast2_43_166 winBackLast2_43_171) (windowJ winBackLast2_43_176 winBackLast2_43_181))) (windowJ (windowJ (windowJ winBackLast2_44_146 winBackLast2_44_151) (windowJ winBackLast2_44_156 winBackLast2_44_161)) (windowJ (windowJ winBackLast2_44_166 winBackLast2_44_171) (windowJ winBackLast2_44_176 winBackLast2_44_181)))))) (windowS (windowS (windowJ (windowJ (windowJ winBackLast2_45_146 winBackLast2_45_151) (windowJ winBackLast2_45_156 winBackLast2_45_161)) (windowJ (windowJ winBackLast2_45_166 winBackLast2_45_171) (windowJ winBackLast2_45_176 winBackLast2_45_181))) (windowJ (windowJ (windowJ winBackLast2_46_146 winBackLast2_46_151) (windowJ winBackLast2_46_156 winBackLast2_46_161)) (windowJ (windowJ winBackLast2_46_166 winBackLast2_46_171) (windowJ winBackLast2_46_176 winBackLast2_46_181)))) (windowS (windowJ (windowJ (windowJ winBackLast2_47_146 winBackLast2_47_151) (windowJ winBackLast2_47_156 winBackLast2_47_161)) (windowJ (windowJ winBackLast2_47_166 winBackLast2_47_171) (windowJ winBackLast2_47_176 winBackLast2_47_181))) (windowS (windowJ (windowJ (windowJ winBackLast2_48_146 winBackLast2_48_151) (windowJ winBackLast2_48_156 winBackLast2_48_161)) (windowJ (windowJ winBackLast2_48_166 winBackLast2_48_171) (windowJ winBackLast2_48_176 winBackLast2_48_181))) (windowJ (windowJ (windowJ winBackLast2_49_146 winBackLast2_49_151) (windowJ winBackLast2_49_156 winBackLast2_49_161)) (windowJ (windowJ winBackLast2_49_166 winBackLast2_49_171) (windowJ winBackLast2_49_176 winBackLast2_49_181))))))) (windowS (windowS (windowS (windowJ (windowJ (windowJ winBackLast2_50_146 winBackLast2_50_151) (windowJ winBackLast2_50_156 winBackLast2_50_161)) (windowJ (windowJ winBackLast2_50_166 winBackLast2_50_171) (windowJ winBackLast2_50_176 winBackLast2_50_181))) (windowJ (windowJ (windowJ winBackLast2_51_146 winBackLast2_51_151) (windowJ winBackLast2_51_156 winBackLast2_51_161)) (windowJ (windowJ winBackLast2_51_166 winBackLast2_51_171) (windowJ winBackLast2_51_176 winBackLast2_51_181)))) (windowS (windowJ (windowJ (windowJ winBackLast2_52_146 winBackLast2_52_151) (windowJ winBackLast2_52_156 winBackLast2_52_161)) (windowJ (windowJ winBackLast2_52_166 winBackLast2_52_171) (windowJ winBackLast2_52_176 winBackLast2_52_181))) (windowS (windowJ (windowJ (windowJ winBackLast2_53_146 winBackLast2_53_151) (windowJ winBackLast2_53_156 winBackLast2_53_161)) (windowJ (windowJ winBackLast2_53_166 winBackLast2_53_171) (windowJ winBackLast2_53_176 winBackLast2_53_181))) (windowJ (windowJ (windowJ winBackLast2_54_146 winBackLast2_54_151) (windowJ winBackLast2_54_156 winBackLast2_54_161)) (windowJ (windowJ winBackLast2_54_166 winBackLast2_54_171) (windowJ winBackLast2_54_176 winBackLast2_54_181)))))) (windowS (windowS (windowJ (windowJ (windowJ winBackLast2_55_146 winBackLast2_55_151) (windowJ winBackLast2_55_156 winBackLast2_55_161)) (windowJ (windowJ winBackLast2_55_166 winBackLast2_55_171) (windowJ winBackLast2_55_176 winBackLast2_55_181))) (windowJ (windowJ (windowJ winBackLast2_56_146 winBackLast2_56_151) (windowJ winBackLast2_56_156 winBackLast2_56_161)) (windowJ (windowJ winBackLast2_56_166 winBackLast2_56_171) (windowJ winBackLast2_56_176 winBackLast2_56_181)))) (windowS (windowJ (windowJ (windowJ winBackLast2_57_146 winBackLast2_57_151) (windowJ winBackLast2_57_156 winBackLast2_57_161)) (windowJ (windowJ winBackLast2_57_166 winBackLast2_57_171) (windowJ winBackLast2_57_176 winBackLast2_57_181))) (windowS (windowJ (windowJ (windowJ winBackLast2_58_146 winBackLast2_58_151) (windowJ winBackLast2_58_156 winBackLast2_58_161)) (windowJ (windowJ winBackLast2_58_166 winBackLast2_58_171) (windowJ winBackLast2_58_176 winBackLast2_58_181))) (windowJ (windowJ (windowJ winBackLast2_59_146 winBackLast2_59_151) (windowJ winBackLast2_59_156 winBackLast2_59_161)) (windowJ (windowJ winBackLast2_59_166 winBackLast2_59_171) (windowJ winBackLast2_59_176 winBackLast2_59_181))))))))
+private theorem winBackLast3_40_186 : Window 40 40 6 186 189 4502 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast3_40_186
+private theorem winBackLast3_41_186 : Window 41 41 6 186 189 4502 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast3_41_186
+private theorem winBackLast3_42_186 : Window 42 42 6 186 189 4502 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast3_42_186
+private theorem winBackLast3_43_186 : Window 43 43 6 186 189 4502 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast3_43_186
+private theorem winBackLast3_44_186 : Window 44 44 6 186 189 4502 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast3_44_186
+private theorem winBackLast3_45_186 : Window 45 45 6 186 189 4502 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast3_45_186
+private theorem winBackLast3_46_186 : Window 46 46 6 186 189 4502 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast3_46_186
+private theorem winBackLast3_47_186 : Window 47 47 6 186 189 4502 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast3_47_186
+private theorem winBackLast3_48_186 : Window 48 48 6 186 189 4502 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast3_48_186
+private theorem winBackLast3_49_186 : Window 49 49 6 186 189 4502 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast3_49_186
+private theorem winBackLast3_50_186 : Window 50 50 6 186 189 4502 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast3_50_186
+private theorem winBackLast3_51_186 : Window 51 51 6 186 189 4502 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast3_51_186
+private theorem winBackLast3_52_186 : Window 52 52 6 186 189 4502 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast3_52_186
+private theorem winBackLast3_53_186 : Window 53 53 6 186 189 4502 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast3_53_186
+private theorem winBackLast3_54_186 : Window 54 54 6 186 189 4502 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast3_54_186
+private theorem winBackLast3_55_186 : Window 55 55 6 186 189 4502 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast3_55_186
+private theorem winBackLast3_56_186 : Window 56 56 6 186 189 4502 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast3_56_186
+private theorem winBackLast3_57_186 : Window 57 57 6 186 189 4502 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast3_57_186
+private theorem winBackLast3_58_186 : Window 58 58 6 186 189 4502 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast3_58_186
+private theorem winBackLast3_59_186 : Window 59 59 6 186 189 4502 :=
+  stripe (fun s j => 171+(15*s+7*j)/10) (fun s j => 171+(15*s+7*j)/10) Calc.Quick.checkBackLast3_59_186
+theorem clock3 : Window 40 59 6 186 189 4502 :=
+  (windowS (windowS (windowS (windowS winBackLast3_40_186 winBackLast3_41_186) (windowS winBackLast3_42_186 (windowS winBackLast3_43_186 winBackLast3_44_186))) (windowS (windowS winBackLast3_45_186 winBackLast3_46_186) (windowS winBackLast3_47_186 (windowS winBackLast3_48_186 winBackLast3_49_186)))) (windowS (windowS (windowS winBackLast3_50_186 winBackLast3_51_186) (windowS winBackLast3_52_186 (windowS winBackLast3_53_186 winBackLast3_54_186))) (windowS (windowS winBackLast3_55_186 winBackLast3_56_186) (windowS winBackLast3_57_186 (windowS winBackLast3_58_186 winBackLast3_59_186)))))
+theorem region146_147 : Section 40 146 6 5013 147 172 179 130213 310 5550 := by decide +kernel
+theorem region146_173 : Section 40 146 6 5013 173 186 179 130213 50 6850 := by decide +kernel
+theorem region146_187 : Section 40 146 6 5013 187 192 179 130213 0 7460 := by decide +kernel
+theorem region146_193 : Section 40 146 6 5013 193 194 179 130213 0 7700 := by decide +kernel
+theorem region146_195 : Section 40 146 6 5013 195 195 179 130213 0 7780 := by decide +kernel
+theorem region180_181 : Section 40 180 6 5013 181 197 185 306400 30 7190 := by decide +kernel
+theorem region186_187 : Section 40 186 6 4502 187 197 189 357267 10 7450 := by decide +kernel
+end Wits.Gaussian.V14.Geo.OuterTrial.Calc.BackProof.Rows40Window

@@ -9,6 +9,10 @@ Solution to Witsenhausen's Counterexample* (v14, December 18, 2026) in Lean 4 wi
 statements are in [Challenge.lean](Challenge.lean), which imports Mathlib alone. They are
 arranged for the [Palomar registry](https://palomar-registry.org/).
 
+The folder [section6/](section6) continues with Theorem 6.1 of the same paper. At the classical
+parameters $k=1/5$ and $\sigma=5$, the optimal cost is $0.166922310095540647682618$ to 24 decimal
+places. See [The classical parameters](#the-classical-parameters).
+
 ## The problem
 
 A state $X\sim N(0,\sigma^2)$ and a noise $Z\sim N(0,1)$ are independent. The first controller
@@ -76,7 +80,24 @@ theorems of Section 3 hold for the same outputs.
 - The search ranges over all bit streams. The function `encodedDensity` of a general stream need not
   be a density. A lower bound on the denominator and clipping turn every stream into a receiver.
 - The numerical design and the bounds at the classical parameters in Section 6 of the paper
-  are not part of these statements.
+  are not part of these statements. Theorem 6.1 is treated in [section6/](section6).
+
+## The classical parameters
+
+Theorem 6.1 of the paper and the table of jumps in Section 6.3 have their own statements,
+[section6/BenchmarkChallenge.lean](section6/BenchmarkChallenge.lean), and their own registry entry.
+Let $\iota$ be the explicit signal of the paper, with nine polynomial branches on $(0,70.5)$, together
+with its fitted receiver. At $k=1/5$ and $\sigma=5$, the following holds for the optimal cost $J^\star$
+over all pairs of Borel functions with finite cost.
+
+- $0.166922310095540647682618169<J^\star<0.166922310095540647682618269$, and the cost of $\iota$
+  exceeds $J^\star$ by less than $9.82\cdot10^{-26}$.
+- For every optimal pair, the root mean square difference from $\iota$ is less than
+  $1.3\cdot10^{-4}$ for the first actions and less than $1.7\cdot10^{-4}$ for the second.
+- Every right-continuous optimal signal has exactly twelve jumps on $[-49.4,49.4]$, with the
+  locations and heights in the table of the paper.
+
+[section6/README.md](section6/README.md) relates each Lean theorem to the paper.
 
 ## Layout
 
@@ -86,6 +107,7 @@ theorems of Section 3 hold for the same outputs.
 | [Solution.lean](Solution.lean) | The same statements, each proved by the theorem of the same name in `Bridge/` |
 | [Bridge/](Bridge) | Proofs of these statements from the theorems of the library |
 | [Wits/](Wits) | The library, 984 modules |
+| [section6/](section6) | Theorem 6.1, a Lake project of its own that uses the library `Wits/` |
 | [scripts/](scripts) | Source checks and the comparison script |
 
 The proofs follow the paper. Gaussian convolution makes the observation density entire, and thus
@@ -106,7 +128,7 @@ lake exe cache get
 lake build
 ```
 
-The comparison used by the registry requires Linux with `bwrap`. It checks each proved statement
+A comparison like that of the registry requires Linux with `bwrap`. It checks each proved statement
 against the Challenge, confirms that only the axioms `propext`, `Quot.sound` and
 `Classical.choice` occur, and replays the proofs with Lean's kernel and two independent kernels,
 con-ron and NanoDa.

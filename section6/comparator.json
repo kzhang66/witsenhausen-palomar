@@ -1,0 +1,11 @@
+{
+  "challenge_module": "BenchmarkChallenge",
+  "solution_module": "BenchmarkSolution",
+  "theorem_names": [
+    "Witsenhausen.benchmark_reference",
+    "Witsenhausen.benchmark_cost",
+    "Witsenhausen.benchmark_pair",
+    "Witsenhausen.benchmark_jumps"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

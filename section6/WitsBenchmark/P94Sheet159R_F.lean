@@ -1,0 +1,36 @@
+/- Part of the Lean 4.36 version of the v14 development. -/
+module
+public import WitsBenchmark.BP94_M
+public import WitsBenchmark.P94Sheet151_M
+
+@[expose] public section
+
+namespace Wits.Gaussian.V14.P1B94.Isolated
+open Wits.Gaussian.V14.Geo.Bare
+local notation "ℕ" => Nat
+set_option maxRecDepth 55000
+set_option maxHeartbeats 300000000
+set_option Elab.async false
+namespace B159
+theorem lockedScan0 : inspectAll (fun x => ((fun h => ticketOK (ticket A.W A.tokens h))) (0+x)) 32 = true := Fast.tickets_of (g := fun x => 0+x) (by decide +kernel)
+theorem lockedScan32 : inspectAll (fun x => ((fun h => ticketOK (ticket A.W A.tokens h))) (32+x)) 32 = true := Fast.tickets_of (g := fun x => 32+x) (by decide +kernel)
+theorem lockedScan64 : inspectAll (fun x => ((fun h => ticketOK (ticket A.W A.tokens h))) (64+x)) 32 = true := Fast.tickets_of (g := fun x => 64+x) (by decide +kernel)
+theorem lockedScan96 : inspectAll (fun x => ((fun h => ticketOK (ticket A.W A.tokens h))) (96+x)) 32 = true := Fast.tickets_of (g := fun x => 96+x) (by decide +kernel)
+theorem lockedScan128 : inspectAll (fun x => ((fun h => ticketOK (ticket A.W A.tokens h))) (128+x)) 31 = true := Fast.tickets_of (g := fun x => 128+x) (by decide +kernel)
+theorem lockedScan : inspectAll (fun h => ticketOK (ticket A.W A.tokens h)) A.tokens = true := (join (f:=(fun h => ticketOK (ticket A.W A.tokens h))) 128 31 (join (f:=(fun h => ticketOK (ticket A.W A.tokens h))) 96 32 (join (f:=(fun h => ticketOK (ticket A.W A.tokens h))) 64 32 (join (f:=(fun h => ticketOK (ticket A.W A.tokens h))) 32 32 (join (f:=(fun h => ticketOK (ticket A.W A.tokens h))) 0 32 (by rfl) lockedScan0) lockedScan32) lockedScan64) lockedScan96) lockedScan128)
+theorem locked : A.locked = true := by
+  rw [Book.locked,lockedScan]
+  decide +kernel
+theorem routes0 : inspectAll (fun x => ((fun h => (A.r h).approved (ticket A.W A.tokens))) (0+x)) 4 = true := Fast.routes_of (g := fun x => A.r (0+x)) (by decide +kernel)
+theorem routes4 : inspectAll (fun x => ((fun h => (A.r h).approved (ticket A.W A.tokens))) (4+x)) 4 = true := Fast.routes_of (g := fun x => A.r (4+x)) (by decide +kernel)
+theorem routes8 : inspectAll (fun x => ((fun h => (A.r h).approved (ticket A.W A.tokens))) (8+x)) 4 = true := Fast.routes_of (g := fun x => A.r (8+x)) (by decide +kernel)
+theorem routes12 : inspectAll (fun x => ((fun h => (A.r h).approved (ticket A.W A.tokens))) (12+x)) 4 = true := Fast.routes_of (g := fun x => A.r (12+x)) (by decide +kernel)
+theorem routes16 : inspectAll (fun x => ((fun h => (A.r h).approved (ticket A.W A.tokens))) (16+x)) 4 = true := Fast.routes_of (g := fun x => A.r (16+x)) (by decide +kernel)
+theorem routes20 : inspectAll (fun x => ((fun h => (A.r h).approved (ticket A.W A.tokens))) (20+x)) 4 = true := Fast.routes_of (g := fun x => A.r (20+x)) (by decide +kernel)
+theorem routes24 : inspectAll (fun x => ((fun h => (A.r h).approved (ticket A.W A.tokens))) (24+x)) 4 = true := Fast.routes_of (g := fun x => A.r (24+x)) (by decide +kernel)
+theorem routes28 : inspectAll (fun x => ((fun h => (A.r h).approved (ticket A.W A.tokens))) (28+x)) 4 = true := Fast.routes_of (g := fun x => A.r (28+x)) (by decide +kernel)
+theorem routes32 : inspectAll (fun x => ((fun h => (A.r h).approved (ticket A.W A.tokens))) (32+x)) 4 = true := Fast.routes_of (g := fun x => A.r (32+x)) (by decide +kernel)
+theorem routes36 : inspectAll (fun x => ((fun h => (A.r h).approved (ticket A.W A.tokens))) (36+x)) 1 = true := Fast.routes_of (g := fun x => A.r (36+x)) (by decide +kernel)
+theorem routes : A.routesOK = true := (join (f:=(fun h => (A.r h).approved (ticket A.W A.tokens))) 36 1 (join (f:=(fun h => (A.r h).approved (ticket A.W A.tokens))) 32 4 (join (f:=(fun h => (A.r h).approved (ticket A.W A.tokens))) 28 4 (join (f:=(fun h => (A.r h).approved (ticket A.W A.tokens))) 24 4 (join (f:=(fun h => (A.r h).approved (ticket A.W A.tokens))) 20 4 (join (f:=(fun h => (A.r h).approved (ticket A.W A.tokens))) 16 4 (join (f:=(fun h => (A.r h).approved (ticket A.W A.tokens))) 12 4 (join (f:=(fun h => (A.r h).approved (ticket A.W A.tokens))) 8 4 (join (f:=(fun h => (A.r h).approved (ticket A.W A.tokens))) 4 4 (join (f:=(fun h => (A.r h).approved (ticket A.W A.tokens))) 0 4 (by rfl) routes0) routes4) routes8) routes12) routes16) routes20) routes24) routes28) routes32) routes36)
+end B159
+end Wits.Gaussian.V14.P1B94.Isolated

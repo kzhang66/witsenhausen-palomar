@@ -1,0 +1,12 @@
+/- Toolchain port of an existing v14 module; statements unchanged. -/
+module
+public import WitsBenchmark.V14SavingPureDot_M
+
+@[expose] public section
+
+namespace Wits.Gaussian.V14.Saving.Hard.Price.Acc
+set_option maxHeartbeats 320000000
+set_option maxRecDepth 11000
+set_option Elab.async false
+theorem gRange1 : inspectAll (fun j => decide (cdfOK (217+j))) 57 = true := by decide +kernel
+end Wits.Gaussian.V14.Saving.Hard.Price.Acc

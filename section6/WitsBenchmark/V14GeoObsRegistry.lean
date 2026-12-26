@@ -1,0 +1,24 @@
+/- Toolchain port of an existing v14 module; statements unchanged. -/
+module
+public import WitsBenchmark.V14GeoCutBook
+public import WitsBenchmark.V14GeoObsFast_M
+public import WitsBenchmark.V14GeoBoxCode_M
+
+@[expose] public section
+
+namespace Wits.Gaussian.V14.Geo
+set_option maxHeartbeats 8000000
+set_option maxRecDepth 6500
+
+def obsWord (i : ℕ) := (0x1fe1579b6c76fc1fa34909bbbe921f6f7adc17f53e1f3c327de32b601effc4146574d81ecd75707ded871e922941a91b081e60cfb1e4ccac1e26a0625d30e21df6373fdaecfa1dbd1f76824b0e1d8da219e47fbe1d559c8006dfc41d270641aac2a31cf8e87cf9c97b1cc259bb8719b51c951c0438b7f11c5f928ef69f641c33303e3c663c1bfea6c72d0c961bd31b36f03f3f1b9f8c73ac15e81b74d2fee45cf51b4239a8e1468a1b184dabe6572d1aeecce42685401abd8159bd7b601a94c703f31b271a64642ac952b71a3c6ba897bb711a0cec48ccaaef19e5b0fe8813e619b70fe5a61eeb19908d3aba0427196a6b06a812b2193cf69b764e61191786161b4cff18eae36924fbe718c62003a9379e189a49f71ca13418762f273ffdf418526c8fdbf8d01827a9e5067de51804890be2a9fc17da86ae3e426c17b80316a4b510178ebc021b22fe176cd1357c53721744406ea7f0e81722e9fd0df5481701e16454e83a16da44122b577216b9c9294c9ef91692d62ab78f0c1672e4945e14a2164c970e7ef230162d2a758d2b7a160e03d8ca27a715e891b020e33d15c9e99186883415a5113b8743a21586e35c8b7da91562a02429894d1544e85009917715276ed56b71351503ef987bc22014e6e5dd82a48214c3f0797bc1de14a75263d0445f1484e24e918b541468abcf2b201a144cac49a1d3ab142ae99f8c1717140f4ba0e31fdc >>> (56*i))%72057594037927936
+
+
+def obsCheck (n : ℕ) := decide (obsBill oldBand cutBook (40+n) 167 = obsWord n)
+
+theorem obsProof1 (n : ℕ) (h : n < 1) : obsCheck n = true := by
+  have : n = 0 := by omega
+  subst n
+  rw [obsCheck,decide_eq_true_eq]
+  exact first_obs
+
+end Wits.Gaussian.V14.Geo

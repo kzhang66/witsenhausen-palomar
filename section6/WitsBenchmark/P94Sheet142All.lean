@@ -1,0 +1,19 @@
+/- Toolchain port of an existing v14 module; statements unchanged. -/
+module
+public import WitsBenchmark.P94Sheet142P0_F_M
+public import WitsBenchmark.P94Sheet142P64_F_M
+public import WitsBenchmark.P94Sheet142R_F
+public import WitsBenchmark.BWP94Span142_M
+
+@[expose] public section
+
+namespace Wits.Gaussian.V14.P1B94.Isolated
+open Wits.Gaussian.V14.Geo.Bare
+local notation "ℕ" => Nat
+set_option maxRecDepth 55000
+set_option maxHeartbeats 300000000
+set_option Elab.async false
+namespace B142
+theorem paid : A.paymentsOK bill = true := (join (f:=(fun h => (A.b h).approved bill)) 80 1 (join (f:=(fun h => (A.b h).approved bill)) 76 4 (join (f:=(fun h => (A.b h).approved bill)) 72 4 (join (f:=(fun h => (A.b h).approved bill)) 68 4 (join (f:=(fun h => (A.b h).approved bill)) 64 4 (join (f:=(fun h => (A.b h).approved bill)) 60 4 (join (f:=(fun h => (A.b h).approved bill)) 56 4 (join (f:=(fun h => (A.b h).approved bill)) 52 4 (join (f:=(fun h => (A.b h).approved bill)) 48 4 (join (f:=(fun h => (A.b h).approved bill)) 44 4 (join (f:=(fun h => (A.b h).approved bill)) 40 4 (join (f:=(fun h => (A.b h).approved bill)) 36 4 (join (f:=(fun h => (A.b h).approved bill)) 32 4 (join (f:=(fun h => (A.b h).approved bill)) 28 4 (join (f:=(fun h => (A.b h).approved bill)) 24 4 (join (f:=(fun h => (A.b h).approved bill)) 20 4 (join (f:=(fun h => (A.b h).approved bill)) 16 4 (join (f:=(fun h => (A.b h).approved bill)) 12 4 (join (f:=(fun h => (A.b h).approved bill)) 8 4 (join (f:=(fun h => (A.b h).approved bill)) 4 4 (join (f:=(fun h => (A.b h).approved bill)) 0 4 (by rfl) pay0) pay4) pay8) pay12) pay16) pay20) pay24) pay28) pay32) pay36) pay40) pay44) pay48) pay52) pay56) pay60) pay64) pay68) pay72) pay76) pay80)
+end B142
+end Wits.Gaussian.V14.P1B94.Isolated

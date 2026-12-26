@@ -1,0 +1,82 @@
+/- Part of the Lean 4.36 version of the v14 development. -/
+module
+public import WitsBenchmark.E17ColD09_M
+public import WitsBenchmark.E17ColD17
+public import WitsBenchmark.E17ColD18
+public import WitsBenchmark.E17ColD19
+public import WitsBenchmark.R17ColWide
+
+@[expose] public section
+
+/-! ### R17ColT010 -/
+section
+noncomputable section
+namespace Wits.Gaussian.V14.Inward.Reach.Joint.CutData.Sweep.Light.Col
+set_option maxRecDepth 100000
+set_option Elab.async false
+set_option autoImplicit false
+def w5873 : ℕ := 0x8002d777877980025a763a388000c827b3fe80033dec648d8000ccb3dcb58002a73d17a48002a126b3198002da43449f8002620b697d8000ceb4b8b080033937407d8000d01f75158002a9e339048002a3be15248002dcdcc5be80026975d0bc8000d51adc5780033424b02d8000d357f0998002ac59cc8d8002a6263c878002df437e80800270b416c88000db571a2b80032eb6228b8000d65c4c548002aea04af78002a85ea5018002e176ed2580027963a2d88000e018b1918003290b248d8000d90ae7bd8002b0b637028002a8ff52338002e3769aad800284c54e608000e174f40a800322ea50518000dba3f5638002b29b1da08002aad58b1b
+theorem t5873 : Rc.pieceJ 1 5873 (-255) 103 6 29 w5873 6 = true := by decide +kernel
+theorem t5874 : Rc.pieceJ 2 5874 (-255) 103 6 21 v2212 16 = true := by decide +kernel
+theorem t5875 : Rc.pieceJ 1 5875 (-255) 103 6 29 v1217 6 = true := by decide +kernel
+theorem t5876 : Rc.pieceJ 4 5876 (-255) 103 6 20 v2382 18 = true := by decide +kernel
+theorem t5877 : Rc.pieceJ 1 5877 (-255) 103 6 29 v1877 6 = true := by decide +kernel
+theorem t5878 : Rc.pieceJ 2 5878 (-255) 103 6 21 v2212 16 = true := by decide +kernel
+theorem t5879 : Rc.pieceJ 1 5879 (-255) 103 6 29 v1877 6 = true := by decide +kernel
+theorem t5880 : Rc.pieceJ 16 5880 (-255) 103 6 17 v2535 114 = true := by decide +kernel
+theorem t5881 : Rc.pieceJ 1 5881 (-254) 103 5 29 v1218 6 = true := by decide +kernel
+theorem t5882 : Rc.pieceJ 2 5882 (-254) 103 5 21 v2213 16 = true := by decide +kernel
+theorem t5883 : Rc.pieceJ 1 5883 (-254) 103 5 29 v1218 6 = true := by decide +kernel
+theorem t5884 : Rc.pieceJ 4 5884 (-254) 103 5 20 v2382 18 = true := by decide +kernel
+end Wits.Gaussian.V14.Inward.Reach.Joint.CutData.Sweep.Light.Col
+end
+end
+
+/-! ### R17ColT219 -/
+section
+noncomputable section
+namespace Wits.Gaussian.V14.Inward.Reach.Joint.CutData.Sweep.Light.Col
+set_option maxRecDepth 100000
+set_option Elab.async false
+set_option autoImplicit false
+theorem t8462 : Rc.pieceJ 2 8462 (-125) 87 4 114 v2374 15 = true := by decide +kernel
+theorem t8463 : Rc.pieceJ 1 8463 (-125) 87 4 115 v1200 14 = true := by decide +kernel
+theorem t8464 : Rc.pieceJ 8 8464 (-126) 87 5 100 v2514 30 = true := by decide +kernel
+def w8465 : ℕ := 0x8000095775aa80001824e3577ffffe548b598000805b74847fffb255f5e88000072f1eb1800007183b0e800009770f7c800018b9400b7ffffe4b9b75800080a6babe7fffb2d30ff68000074a907880000733421d80000996d1b88000194fedf07ffffe428000800080f024487fffb352bd4580000766282f8000074e6e0f800009b6bae3800019e8ec687ffffe3938f480008137b1a27fffb3d4ee8380000781e47080000769bd7f800009d6c97580001a843a7c7ffffe2fc6528000817d633c7fffb45994268000079dc3cb800007852f04800009f6fbdd80001b21d6dc7ffffe262828800081c139717fffb4e09e6b800007b9c4c9800007a0c12880000a17507f80001bc1bfdd7ffffe1c5e8c80008203348c7fffb569fd5c800007d5e5ea800007bc726f80000a37c5b580001c63f37d7ffffe12699a8000824354c27fffb5f5a0cc800007f225a3800007d8415480000a5859cf80001d086f5e7ffffe084974800082819a367fffb68378628000080e8262800007f42c4880000a790b1180001daf30c87ffffdfdfe3f800082be04f87fffb71373918000082afa8d8000081031b380000a99d7b880001e5834ac7ffffdf38824800082f895027fffb7a581a2800008478c7f8000082c4ff880000ababdf580001f0377a07ffffde8e74b800083314a3c7fffb83991b380000864368d80000848856e80000adbbbf180001fb0f5e07ffffdda5f318000836824777fffb8cf92b680000880f70180000856398d80000afccfca80002060ab507ffffdcf607b8000839d23737fffb967737d8000089dcc20800008726026
+theorem t8465 : Rc.pieceJ 1 8465 (-125) 87 4 115 w8465 14 = true := by decide +kernel
+theorem t8466 : Rc.pieceJ 2 8466 (-125) 87 4 114 v2374 15 = true := by decide +kernel
+def w8467 : ℕ := 0x8000095775aa80001824e3577ffffe548b598000805b74847fffb255f5e88000072f1eb1800007183b0e800009770f7c800018b9400b7ffffe4b9b75800080a6babe7fffb2d30ff68000074a907880000733421d80000996d1b88000194fedf07ffffe428000800080f024487fffb352bd4580000766282f8000074e6e0f800009b6bae3800019e8ec687ffffe3938f480008137b1a27fffb3d4ee8380000781e47080000769bd7f800009d6c97580001a843a7c7ffffe2fc6528000817d633c7fffb45994268000079dc3cb800007852f04800009f6fbdd80001b21d6dc7ffffe262828800081c139717fffb4e09e6b800007b9c4c9800007a0c12880000a17507f80001bc1bfdd7ffffe1c5e8c80008203348c7fffb569fd5c800007d5e5ea800007bc726f80000a37c5b580001c63f37d7ffffe12699a8000824354c27fffb5f5a0cc800007f225a3800007d8415480000a5859cf80001d086f5e7ffffe084974800082819a367fffb68378628000080e8262800007f42c4880000a790b1180001daf30c87ffffdfdfe3f800082be04f87fffb71373918000082afa8d8000081031b380000a99d7b880001e5834ac7ffffdf38824800082f895027fffb7a581a2800008478c7f8000082c4ff880000ababdf580001f0377a07ffffde8e74b800083314a3c7fffb83991b380000864368d80000848856e80000adbbbf180001fb0f5e07ffffdda5f318000836824777fffb8cf92b680000880f70180000856398d80000afccfca80002060ab507ffffdcf607b8000839d23737fffb967737d8000089dcc20800008726026
+theorem t8467 : Rc.pieceJ 1 8467 (-125) 87 4 115 w8467 14 = true := by decide +kernel
+theorem t8468 : Rc.pieceJ 4 8468 (-125) 87 4 112 v2463 18 = true := by decide +kernel
+theorem t8469 : Rc.pieceJ 1 8469 (-125) 87 4 115 v1864 14 = true := by decide +kernel
+theorem t8470 : Rc.pieceJ 2 8470 (-125) 87 4 114 v2374 15 = true := by decide +kernel
+def w8471 : ℕ := 0x800009416d9980001804c0ca7ffffe5150d380007f98ef067fffb2b44bf78000071ce0a58000070c2f9480000960acc98000189805957ffffe48549b80007fe3053f7fffb330a8388000073802d58000072702378000098013c08000192d95497ffffe3f2d0d8000802b40907fffb3af92d6800007534a6180000741f95b8000099fa105800019c56f3e7ffffe35da2580008071a17f7fffb430fc9d8000076eb5e78000075d13a2800009bf531780001a5f92757ffffe2c5bea800080b628867fffb4b4d6228000078a43fd800007784fa2800009df286980001afbfd967ffffe22b26d800080f8d6087fffb53b0fc2800007a5f33080000793abea800009ff1f6380001b9aaef07ffffe18ddc580008139aa597fffb5c399a7800007c1c203800007af270180000a1f366580001c3ba47b7ffffe0ede1180008178a5b87fffb64e63c6800007ddaef1800007cabf6380000a3f6bc280001cdedbd67ffffe04b377800081b5c8547fffb6db5de3800007f9b86d800007e6738580000a5fbdc680001d84524a7ffffdfa5e1c800081f112477fffb76a779580000815dcdf8000080241d480000a802ab280001e2c04c67ffffdefde2c8000822a83967fffb7fba046800008321aaa8000081e28b480000aa0b0bc80001ed5efe17ffffde533cf800082621c377fffb88ec7348000084e70268000083a268080000ac14e1280001f820fdb7ffffdda5f3180008297dc077fffb923db768000086adba480000856398d80000aeaea0c80002040768e7ffffdcf607b8000831175d17fffb99f05d88000088ed090800008726026
+theorem t8471 : Rc.pieceJ 1 8471 (-125) 87 4 115 w8471 14 = true := by decide +kernel
+theorem t8472 : Rc.pieceJ 16 8472 (-126) 87 5 29 v2555 122 = true := by decide +kernel
+theorem t8473 : Rc.pieceJ 1 8473 (-125) 87 4 115 v2202 15 = true := by decide +kernel
+end Wits.Gaussian.V14.Inward.Reach.Joint.CutData.Sweep.Light.Col
+end
+end
+
+/-! ### R17ColT223 -/
+section
+noncomputable section
+namespace Wits.Gaussian.V14.Inward.Reach.Joint.CutData.Sweep.Light.Col
+set_option maxRecDepth 100000
+set_option Elab.async false
+set_option autoImplicit false
+theorem t8511 : Rc.pieceJ 1 8511 (-123) 87 2 117 v1208 14 = true := by decide +kernel
+theorem t8512 : Rc.pieceJ 8 8512 (-123) 87 2 100 v2515 32 = true := by decide +kernel
+theorem t8513 : Rc.pieceJ 1 8513 (-123) 87 2 117 v2207 14 = true := by decide +kernel
+theorem t8514 : Rc.pieceJ 2 8514 (-123) 87 2 116 v2377 15 = true := by decide +kernel
+theorem t8515 : Rc.pieceJ 1 8515 (-123) 87 2 117 v2207 14 = true := by decide +kernel
+theorem t8516 : Rc.pieceJ 4 8516 (-123) 87 2 115 v2464 16 = true := by decide +kernel
+theorem t8517 : Rc.pieceJ 1 8517 (-123) 87 2 117 v2207 14 = true := by decide +kernel
+theorem t8518 : Rc.pieceJ 2 8518 (-123) 87 2 116 v2377 15 = true := by decide +kernel
+theorem t8519 : Rc.pieceJ 1 8519 (-123) 87 2 117 v2207 14 = true := by decide +kernel
+theorem t8521 : Rc.pieceJ 1 8521 (-122) 87 1 118 v1871 13 = true := by decide +kernel
+theorem t8522 : Rc.pieceJ 2 8522 (-122) 87 1 117 v2378 14 = true := by decide +kernel
+theorem t8523 : Rc.pieceJ 1 8523 (-122) 87 1 118 v1209 13 = true := by decide +kernel
+end Wits.Gaussian.V14.Inward.Reach.Joint.CutData.Sweep.Light.Col
+end
+end
