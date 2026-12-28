@@ -4,6 +4,11 @@
 [doi:10.5281/zenodo.25402366](https://doi.org/10.5281/zenodo.25402366) ·
 [Statements](BenchmarkChallenge.lean) · [Proofs](BenchmarkSolution.lean) · [Metadata](formalization.yaml)
 
+**This folder is a migration to Lean 4.36, made for registration in Palomar. It contains no new results.**
+The main Lean development is [assets/Lean](https://github.com/kzhang66/kzhang66.github.io/tree/master/assets/Lean),
+in Lean 4.19. It is the one that the paper links to, and it already proves
+[the results stated here](https://github.com/kzhang66/kzhang66.github.io/tree/master/assets/Lean/24-decimals).
+
 This folder states and proves Theorem 6.1 of *A Constructive Solution to Witsenhausen's
 Counterexample* (v14, December 18, 2026) in Lean 4 with Mathlib, together with the table of jumps
 that precedes it. The parameters are $k=1/5$ and $\sigma=5$. The results of Sections 2–5, for general

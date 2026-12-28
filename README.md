@@ -4,11 +4,10 @@
 [doi:10.5281/zenodo.25402366](https://doi.org/10.5281/zenodo.25402366) ·
 [Statements](Challenge.lean) · [Proofs](Solution.lean) · [Metadata](formalization.yaml)
 
-**This repository is a migration to Lean 4.36, made for registration in Palomar. It contains no new
-results.** The main Lean development is
-[assets/Lean](https://github.com/kzhang66/kzhang66.github.io/tree/master/assets/Lean), in Lean 4.19. It is
-the one that the paper links to, and it already proves the results stated here. See
-[Relation to the original formalization](#relation-to-the-original-formalization).
+**This repository is a migration to Lean 4.36, made for registration in Palomar. It contains no new results.**
+The main Lean development is [assets/Lean](https://github.com/kzhang66/kzhang66.github.io/tree/master/assets/Lean),
+in Lean 4.19. It is the one that the paper links to, and it already proves
+[the results stated here](https://github.com/kzhang66/kzhang66.github.io/tree/master/assets/Lean).
 
 This repository states and proves the numbered results of Sections 2–5 of *A Constructive
 Solution to Witsenhausen's Counterexample* (v14, December 18, 2026) in Lean 4 with Mathlib. The
