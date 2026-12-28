@@ -4,6 +4,12 @@
 [doi:10.5281/zenodo.25402366](https://doi.org/10.5281/zenodo.25402366) ·
 [Statements](Challenge.lean) · [Proofs](Solution.lean) · [Metadata](formalization.yaml)
 
+**This repository is a migration to Lean 4.36, made for registration in Palomar. It contains no new
+results.** The main Lean development is
+[assets/Lean](https://github.com/kzhang66/kzhang66.github.io/tree/master/assets/Lean), in Lean 4.19. It is
+the one that the paper links to, and it already proves the results stated here. See
+[Relation to the original formalization](#relation-to-the-original-formalization).
+
 This repository states and proves the numbered results of Sections 2–5 of *A Constructive
 Solution to Witsenhausen's Counterexample* (v14, December 18, 2026) in Lean 4 with Mathlib. The
 statements are in [Challenge.lean](Challenge.lean), which imports Mathlib alone. They are
@@ -99,6 +105,12 @@ over all pairs of Borel functions with finite cost.
 
 [section6/README.md](section6/README.md) relates each Lean theorem to the paper.
 
+## Other effort weights
+
+The folder [lower-bounds/](lower-bounds) proves strict lower bounds for the optimal cost at $\sigma=5$ and
+$k=0.3$, $0.4$ and $0.5$, and links to the proof for $k=0.1$. These bounds extend the paper to
+further parameters.
+
 ## Layout
 
 | Path | Content |
@@ -108,6 +120,7 @@ over all pairs of Borel functions with finite cost.
 | [Bridge/](Bridge) | Proofs of these statements from the theorems of the library |
 | [Wits/](Wits) | The library, 984 modules |
 | [section6/](section6) | Theorem 6.1, a Lake project of its own that uses the library `Wits/` |
+| [lower-bounds/](lower-bounds) | Lower bounds at $k=0.3,0.4,0.5$, each a Lake project of its own |
 | [scripts/](scripts) | Source checks and the comparison script |
 
 The proofs follow the paper. Gaussian convolution makes the observation density entire, and thus

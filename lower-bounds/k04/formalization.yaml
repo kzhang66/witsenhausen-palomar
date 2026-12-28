@@ -1,0 +1,96 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Witsenhausen's counterexample: a lower bound for the optimal cost at k = 0.4"
+  description: >-
+    Witsenhausen's counterexample is a linear quadratic Gaussian control problem in which two
+    controllers have different information. At effort weight k = 0.4 and standard deviation sigma = 5,
+    this formalization proves that the optimal cost over all admissible Borel control laws is greater than
+    0.4739682537791. No symmetry, monotonicity or number of jumps of the control laws is assumed. The
+    numerical certificates are checked by the Lean kernel.
+  authors:
+    - "Kaiqing Zhang"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Kaiqing Zhang"
+
+classification:
+  arxiv: ["math.OC", "eess.SY"]
+  msc2020: ["93E20", "93A14", "65G20"]
+
+sources:
+  - title: "A strict lower bound for Witsenhausen's counterexample at k = 0.4"
+    authors:
+      - "Kaiqing Zhang"
+    type: "original-proof"
+    relationship: "other"
+    location: "https://github.com/kzhang66/kzhang66.github.io/tree/af9f5f8ad20434c203cd310f21d489d871237d27/assets/Lean/other-parameter-lower-bounds"
+    note: >-
+      The earlier Lean 4.19 development at this location proves the same lower bound. This version uses
+      revised prices and phase averages and proves the bound directly without the classical lower bound.
+    author_endorsement: "participated"
+  - title: "A Constructive Solution to Witsenhausen's Counterexample"
+    authors:
+      - "GPT-6.3 Astra (OpenAI)"
+      - "Kaiqing Zhang"
+    id: "doi:10.5281/zenodo.25402366"
+    type: "paper"
+    relationship: "background"
+    note: >-
+      Preprint. Defines the model for general parameters. The bound of this entry is not a numbered result of
+      version 14.
+    author_endorsement: "participated"
+  - title: "A counterexample in stochastic optimum control"
+    authors:
+      - "Hans S. Witsenhausen"
+    id: "doi:10.1137/0306011"
+    type: "paper"
+    location: "SIAM Journal on Control 6(1):131-147, 1968"
+    relationship: "background"
+    note: >-
+      Introduces the problem.
+related_formalizations:
+  - id: "https://palomar-registry.org/entry?id=PALOMAR-2026-12-23-000013"
+    relationship: "builds-on"
+    note: >-
+      Treats general parameters. This entry uses the same definitions of the model.
+
+status:
+  scope: >-
+    One theorem, a strict lower bound for the infimum of the cost at k = 0.4 and sigma = 5. No upper bound
+    is stated.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+
+automation:
+  methods:
+    - method: "agent"
+      models: ["GPT-6.3 Astra (OpenAI)", "Claude Opus 5.6 (Anthropic)", "earlier OpenAI and Anthropic models"]
+      framework: "n/a"
+      tool_setup: >-
+        AI-assisted derivations, proofs, certificate generation and Lean programming, directed by the
+        human author.
+  spend_usd: "not tracked"
+  notes: >-
+    The human author directed the work and is responsible for it.
+
+fidelity:
+  divergences: >-
+    The proof bounds the infimum over all Borel measurable pairs, with infinite cost allowed. The compared
+    statement takes the infimum over pairs whose two cost terms are finite, as in the first entry.
+
+review:
+  status: "unreviewed"
+  notes: >-
+    No outside review. In the author's own runs, an export of `WitsBounds.k4`, from which Solution.lean
+    derives the statement, passed Lean's kernel and con-ron.
+
+alignment:
+  namespace: "Witsenhausen"
+  statements:
+    - {source: "Lower bound at k = 0.4", lean: "Witsenhausen.lower_bound_four_tenths", module: "Solution", status: "proved"}
+
+acknowledgements: >-
+  Lean 4, Mathlib and its contributors, and the Palomar registry template.
