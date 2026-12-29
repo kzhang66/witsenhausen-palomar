@@ -106,8 +106,8 @@ over all pairs of Borel functions with finite cost.
 
 ## Other effort weights
 
-The folder [lower-bounds/](lower-bounds) proves strict lower bounds for the optimal cost at $\sigma=5$ and
-$k=0.3$, $0.4$ and $0.5$, and links to the proof for $k=0.1$. These bounds extend the paper to
+The folder [lower-bounds/](lower-bounds) proves a strict lower bound for the optimal cost at $\sigma=5$ and
+$k=0.3$, and links to the proofs for $k=0.1$, $0.4$ and $0.5$. These bounds extend the paper to
 further parameters.
 
 ## Layout
@@ -119,7 +119,7 @@ further parameters.
 | [Bridge/](Bridge) | Proofs of these statements from the theorems of the library |
 | [Wits/](Wits) | The library, 984 modules |
 | [section6/](section6) | Theorem 6.1, a Lake project of its own that uses the library `Wits/` |
-| [lower-bounds/](lower-bounds) | Lower bounds at $k=0.3,0.4,0.5$, each a Lake project of its own |
+| [lower-bounds/](lower-bounds) | The lower bound at $k=0.3$, a Lake project of its own, and links to the other bounds |
 | [scripts/](scripts) | Source checks and the comparison script |
 
 The proofs follow the paper. Gaussian convolution makes the observation density entire, and thus
