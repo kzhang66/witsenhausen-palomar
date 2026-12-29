@@ -33,8 +33,8 @@ def p0 (x : ℤ) : ℝ := if -23 ≤ x ∧ x ≤ 23 then (p0N (x+23).toNat:ℝ)/
 def p12N (i : ℕ) : ℕ := [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 12727, 1267, 0, 0, 16165, 736, 0, 5978, 11474, 0, 0, 11474, 5978, 0, 736, 16165, 0, 0, 1267, 12727, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0].getD i 0
 def p12 (x : ℤ) : ℝ := if -23 ≤ x ∧ x ≤ 23 then (p12N (x+23).toNat:ℝ)/10^6 else 0
 def floorRows : ℝ :=
-  Pair.m0 spacing*((47678365796+47657259730)/(2*10^11)-mass0*PhaseLift.err stepSize)+
-  Pair.m1 spacing*((45785894141+45753557200)/(2*10^11)-mass1*PhaseLift.err stepSize)-coef*stepSize^2/24
+  Pair.m0 spacing*((47671365796+47650259730)/(2*10^11)-mass0*PhaseLift.err stepSize)+
+  Pair.m1 spacing*((44685894141+44653557200)/(2*10^11)-mass1*PhaseLift.err stepSize)-coef*stepSize^2/24
 def mainScale : ℝ := dilation^2*PhaseLift.eta stepSize dilation 7
 def penalty : ℝ := Projected.delta stepSize dilation 7 center young weight
 def shiftCost : ℝ := Projected.debit (16/100 : ℝ) stepSize dilation 7 center young weight
@@ -86,10 +86,10 @@ theorem flip12 (j : ℤ) : p12 (-j-1) = p12 j :=
 
 /-- The 4 finite row statements give the row floor. -/
 theorem floor_bound {R : ℝ → ℝ} (hr : Regular R)
-    (h0_0 : BothTest 28 4 coef stepSize 0 w p0 R mass0 47678365796)
-    (h0_12 : BothTest 28 4 coef stepSize (1/2) w p12 R mass0 47657259730)
-    (h1_0 : BothTest 28 4 coef stepSize 0 v p0 R mass1 45785894141)
-    (h1_12 : BothTest 28 4 coef stepSize (1/2) v p12 R mass1 45753557200) :
+    (h0_0 : BothTest 28 4 coef stepSize 0 w p0 R mass0 47671365796)
+    (h0_12 : BothTest 28 4 coef stepSize (1/2) w p12 R mass0 47650259730)
+    (h1_0 : BothTest 28 4 coef stepSize 0 v p0 R mass1 44685894141)
+    (h1_12 : BothTest 28 4 coef stepSize (1/2) v p12 R mass1 44653557200) :
     floorRows ≤ average coef dilation stepSize R := by
   obtain ⟨hh,_,hb,_,_,_,ht,_,he,hD,hu,_⟩ := parameters
   have hc : 0 < coef := by unfold coef; positivity

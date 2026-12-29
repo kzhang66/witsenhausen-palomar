@@ -38,7 +38,7 @@ lake exe cache get
 lake build
 ```
 
-In our run, one replay of the proof through Lean's kernel took about 2.6 hours.
+In our run, one replay of the proof through Lean's kernel took about 1.7 hours.
 
 ## Authorship
 

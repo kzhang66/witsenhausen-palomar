@@ -1,7 +1,7 @@
 module
-public import WitsBounds.JointK5G0N52
+public import WitsBounds.JointK5G0N48
 @[expose] public section
-#k5g0vec_worker 52 0 50
-#k5g0vec_worker 52 50 50
-#k5g0vec_worker 52 100 50
-#k5g0vec_worker 52 150 50
+#k5g0vec_worker 48 0 50
+#k5g0vec_worker 48 50 50
+#k5g0vec_worker 48 100 50
+#k5g0vec_worker 48 150 50

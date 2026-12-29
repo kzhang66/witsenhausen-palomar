@@ -51,40 +51,26 @@ public import WitsBounds.JointK4G0W48
 public import WitsBounds.JointK4G0W49
 public import WitsBounds.JointK4G0W50
 public import WitsBounds.JointK4G0W51
-public import WitsBounds.JointK4G0W52
-public import WitsBounds.JointK4G0W53
-public import WitsBounds.JointK4G0W54
-public import WitsBounds.JointK4G0W55
-public import WitsBounds.JointK4G0W56
-public import WitsBounds.JointK4G0W57
-public import WitsBounds.JointK4G0W58
-public import WitsBounds.JointK4G0W59
-public import WitsBounds.JointK4G0W60
-public import WitsBounds.JointK4G0W61
-public import WitsBounds.JointK4G0W62
-public import WitsBounds.JointK4G0W63
-public import WitsBounds.JointK4G0W64
-public import WitsBounds.JointK4G0W65
 public import WitsBounds.Select44
 @[expose] public section
-#k4g0vec_layer 56 431
-#k4g0vec_layer 55 481
-#k4g0vec_layer 54 477
-#k4g0vec_layer 53 464
-#k4g0vec_layer 52 450
-#k4g0vec_layer 51 435
-#k4g0vec_layer 50 422
-#k4g0vec_layer 49 409
-#k4g0vec_layer 48 395
-#k4g0vec_layer 47 381
-#k4g0vec_layer 46 366
-#k4g0vec_layer 45 350
-#k4g0vec_layer 44 333
-#k4g0vec_layer 43 317
-#k4g0vec_layer 42 301
-#k4g0vec_layer 41 285
+#k4g0vec_layer 56 28
+#k4g0vec_layer 55 31
+#k4g0vec_layer 54 60
+#k4g0vec_layer 53 103
+#k4g0vec_layer 52 114
+#k4g0vec_layer 51 168
+#k4g0vec_layer 50 227
+#k4g0vec_layer 49 276
+#k4g0vec_layer 48 285
+#k4g0vec_layer 47 310
+#k4g0vec_layer 46 325
+#k4g0vec_layer 45 323
+#k4g0vec_layer 44 319
+#k4g0vec_layer 43 309
+#k4g0vec_layer 42 298
+#k4g0vec_layer 41 284
 #k4g0vec_layer 40 269
-#k4g0vec_layer 39 254
+#k4g0vec_layer 39 253
 #k4g0vec_layer 38 239
 #k4g0vec_layer 37 225
 #k4g0vec_layer 36 211
@@ -104,23 +90,23 @@ public import WitsBounds.Select44
 #k4g0vec_layer 22 86
 #k4g0vec_layer 21 80
 #k4g0vec_layer 20 74
-#k4g0vec_layer 19 68
-#k4g0vec_layer 18 63
-#k4g0vec_layer 17 57
-#k4g0vec_layer 16 51
-#k4g0vec_layer 15 46
-#k4g0vec_layer 14 40
-#k4g0vec_layer 13 36
-#k4g0vec_layer 12 31
-#k4g0vec_layer 11 27
-#k4g0vec_layer 10 24
-#k4g0vec_layer 9 21
-#k4g0vec_layer 8 17
-#k4g0vec_layer 7 13
-#k4g0vec_layer 6 10
-#k4g0vec_layer 5 7
-#k4g0vec_layer 4 4
-#k4g0vec_layer 3 2
+#k4g0vec_layer 19 67
+#k4g0vec_layer 18 61
+#k4g0vec_layer 17 55
+#k4g0vec_layer 16 49
+#k4g0vec_layer 15 42
+#k4g0vec_layer 14 36
+#k4g0vec_layer 13 30
+#k4g0vec_layer 12 25
+#k4g0vec_layer 11 20
+#k4g0vec_layer 10 16
+#k4g0vec_layer 9 12
+#k4g0vec_layer 8 9
+#k4g0vec_layer 7 6
+#k4g0vec_layer 6 3
+#k4g0vec_layer 5 2
+#k4g0vec_layer 4 1
+#k4g0vec_layer 3 1
 #k4g0vec_layer 2 1
 #k4g0vec_layer 1 1
 #k4g0vec_layer 0 1
@@ -190,15 +176,15 @@ end ContactsV3.Row.FewK4G0P0.Fleet.V4
 open Four.Row ContactsV3.Row.Compact4 ContactsV3.Row.Compact4.Vec
 namespace ContactsV3.Row.FewK4G0P0.Fleet
 theorem compactRoot (xs : List Nat) (p : Four.Row.Legal grid 0 [] xs) :
-    47678365796 ≤ ContactsV3.Row.cost grid links 0 [] xs := by
-  exact top4 (g := grid) (l := links) (j := 0) (goal := 47678365796)
+    47671365796 ≤ ContactsV3.Row.cost grid links 0 [] xs := by
+  exact top4 (g := grid) (l := links) (j := 0) (goal := 47671365796)
     (t := _root_.ContactsV3.Row.FewK4G0P0.Fleet.V4.NT0) (fun k => (_root_.ContactsV3.Row.FewK4G0P0.Fleet.V4.allFour k).1.2)
     (by decide +kernel) (by decide +kernel) xs p
 end ContactsV3.Row.FewK4G0P0.Fleet
 namespace ContactsV3.Row.FewK4G0P12.Fleet
 theorem compactRoot (xs : List Nat) (p : Four.Row.Legal grid 0 [] xs) :
-    47657259730 ≤ ContactsV3.Row.cost grid links 0 [] xs := by
-  exact top4 (g := grid) (l := links) (j := 1) (goal := 47657259730)
+    47650259730 ≤ ContactsV3.Row.cost grid links 0 [] xs := by
+  exact top4 (g := grid) (l := links) (j := 1) (goal := 47650259730)
     (t := _root_.ContactsV3.Row.FewK4G0P0.Fleet.V4.NT0) (fun k => (_root_.ContactsV3.Row.FewK4G0P0.Fleet.V4.allFour k).2.1.2)
     (by decide +kernel) (by decide +kernel) xs p
 end ContactsV3.Row.FewK4G0P12.Fleet

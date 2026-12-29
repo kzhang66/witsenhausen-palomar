@@ -62,10 +62,10 @@ end K3
 
 namespace K4
 theorem bound
-    (t0_0 : Table 28 4 coef stepSize 0 w p0 47678365796)
-    (t0_12 : Table 28 4 coef stepSize (1/2) w p12 47657259730)
-    (t1_0 : Table 28 4 coef stepSize 0 v p0 45785894141)
-    (t1_12 : Table 28 4 coef stepSize (1/2) v p12 45753557200) :
+    (t0_0 : Table 28 4 coef stepSize 0 w p0 47671365796)
+    (t0_12 : Table 28 4 coef stepSize (1/2) w p12 47650259730)
+    (t1_0 : Table 28 4 coef stepSize 0 v p0 44685894141)
+    (t1_12 : Table 28 4 coef stepSize (1/2) v p12 44653557200) :
     0.4739682537791 < (optimum (4/10)).toReal := by
   obtain ⟨w⟩ := existsWinner (show (0:ℝ) < 4/10 by norm_num)
   have e := w.attained

@@ -89,12 +89,12 @@ end K4
 
 namespace K5
 theorem bound
-    (t0_0 : Table 28 4 coef stepSize 0 w p0 63766700056)
-    (t0_13 : Table 28 4 coef stepSize (1/3) w p13 63782311176)
-    (t0_m13 : Table 28 4 coef stepSize (-1/3) w pm13 63782297342)
-    (t1_0 : Table 28 4 coef stepSize 0 v p0 63059246981)
-    (t1_13 : Table 28 4 coef stepSize (1/3) v p13 63076642462)
-    (t1_m13 : Table 28 4 coef stepSize (-1/3) v pm13 63078904390) :
+    (t0_0 : Table 28 4 coef stepSize 0 w p0 63765900056)
+    (t0_13 : Table 28 4 coef stepSize (1/3) w p13 63781511176)
+    (t0_m13 : Table 28 4 coef stepSize (-1/3) w pm13 63781497342)
+    (t1_0 : Table 28 4 coef stepSize 0 v p0 62969246981)
+    (t1_13 : Table 28 4 coef stepSize (1/3) v p13 62986642462)
+    (t1_m13 : Table 28 4 coef stepSize (-1/3) v pm13 62988904390) :
     0.6353741076769 < (optimum (5/10)).toReal := by
   obtain ⟨w⟩ := existsWinner (show (0:ℝ) < 5/10 by norm_num)
   have e := w.attained

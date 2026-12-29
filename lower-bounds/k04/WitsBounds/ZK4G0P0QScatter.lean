@@ -14,45 +14,39 @@ public import WitsBounds.ZK4G0P0QRB11
 public import WitsBounds.ZK4G0P0QRB12
 public import WitsBounds.ZK4G0P0QRB13
 public import WitsBounds.ZK4G0P0QRB14
-public import WitsBounds.ZK4G0P0QRB15
-public import WitsBounds.ZK4G0P0QRB16
-public import WitsBounds.ZK4G0P0QRB17
-public import WitsBounds.ZK4G0P0QRB18
-public import WitsBounds.ZK4G0P0QRB19
-public import WitsBounds.ZK4G0P0QRB20
 public import WitsBounds.ZK4G0P0QSites
 @[expose] public section
 #zk4g0p0q_scat_all 0 0
 
-#zk4g0p0q_scat_all 1 1
+#zk4g0p0q_scat_all 1 0
 
-#zk4g0p0q_scat_all 2 1
+#zk4g0p0q_scat_all 2 0
 
 #zk4g0p0q_scat_all 3 1
 
 #zk4g0p0q_scat_all 4 1
 
-#zk4g0p0q_scat_all 5 2
+#zk4g0p0q_scat_all 5 1
 
-#zk4g0p0q_scat_all 6 2
+#zk4g0p0q_scat_all 6 1
 
-#zk4g0p0q_scat_all 7 3
+#zk4g0p0q_scat_all 7 1
 
-#zk4g0p0q_scat_all 8 4
+#zk4g0p0q_scat_all 8 2
 
-#zk4g0p0q_scat_all 9 5
+#zk4g0p0q_scat_all 9 3
 
-#zk4g0p0q_scat_all 10 5
+#zk4g0p0q_scat_all 10 4
 
-#zk4g0p0q_scat_all 11 6
+#zk4g0p0q_scat_all 11 4
 
-#zk4g0p0q_scat_all 12 7
+#zk4g0p0q_scat_all 12 5
 
-#zk4g0p0q_scat_all 13 9
+#zk4g0p0q_scat_all 13 7
 
-#zk4g0p0q_scat_all 14 9
+#zk4g0p0q_scat_all 14 8
 
-#zk4g0p0q_scat_all 15 11
+#zk4g0p0q_scat_all 15 10
 
 #zk4g0p0q_scat_all 16 11
 
@@ -100,38 +94,38 @@ public import WitsBounds.ZK4G0P0QSites
 
 #zk4g0p0q_scat_all 38 48
 
-#zk4g0p0q_scat_all 39 51
+#zk4g0p0q_scat_all 39 50
 
 #zk4g0p0q_scat_all 40 54
 
 #zk4g0p0q_scat_all 41 57
 
-#zk4g0p0q_scat_all 42 60
+#zk4g0p0q_scat_all 42 59
 
-#zk4g0p0q_scat_all 43 63
+#zk4g0p0q_scat_all 43 62
 
-#zk4g0p0q_scat_all 44 67
+#zk4g0p0q_scat_all 44 64
 
-#zk4g0p0q_scat_all 45 70
+#zk4g0p0q_scat_all 45 64
 
-#zk4g0p0q_scat_all 46 74
+#zk4g0p0q_scat_all 46 65
 
-#zk4g0p0q_scat_all 47 77
+#zk4g0p0q_scat_all 47 61
 
-#zk4g0p0q_scat_all 48 80
+#zk4g0p0q_scat_all 48 54
 
-#zk4g0p0q_scat_all 49 83
+#zk4g0p0q_scat_all 49 53
 
-#zk4g0p0q_scat_all 50 86
+#zk4g0p0q_scat_all 50 42
 
-#zk4g0p0q_scat_all 51 89
+#zk4g0p0q_scat_all 51 30
 
-#zk4g0p0q_scat_all 52 91
+#zk4g0p0q_scat_all 52 20
 
-#zk4g0p0q_scat_all 53 94
+#zk4g0p0q_scat_all 53 18
 
-#zk4g0p0q_scat_all 54 97
+#zk4g0p0q_scat_all 54 10
 
-#zk4g0p0q_scat_all 55 98
+#zk4g0p0q_scat_all 55 5
 
-#zk4g0p0q_scat_all 56 90
+#zk4g0p0q_scat_all 56 5

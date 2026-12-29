@@ -383,8 +383,8 @@ meta def smallLeaf (Q z h : Expr) (nms : Array Expr) (lv : Array (Array Expr)) (
     let w := nms[q]!.appArg!
     let (pq,memo') := (pick Q h lv l q).run memo
     memo := memo'
-    p := mkAppN (mkConst ``Compact3.AllR.join) #[Q,w,e,lit a,lit c,pq,p]
-    e := mkApp4 (mkConst ``Compact3.join) w (lit a) (lit c) e
+    p := mkAppN (mkConst ``Compact3.AllR.joinMask) #[Q,w,e,lit a,lit c,pq,p]
+    e := mkApp4 (mkConst ``Compact3.joinMask) w (lit a) (lit c) e
   let mut m : Std.HashMap Nat Nat := {}
   m := m.insert none' off
   let mut t := 0
@@ -434,8 +434,8 @@ meta def ysmallLeaf (Q z h : Expr) (nms : Array Expr) (lv : Array (Array Expr)) 
     let w := nms[q]!.appArg!
     let (pq,memo') := (ypick Q h lv l q).run memo
     memo := memo'
-    p := mkAppN (mkConst ``Compact3.Vec.AllY.join) #[Q,w,e,lit a,lit c,pq,p]
-    e := mkApp4 (mkConst ``Compact3.Vec.join4) w (lit a) (lit c) e
+    p := mkAppN (mkConst ``Compact3.Vec.AllY.joinMask) #[Q,w,e,lit a,lit c,pq,p]
+    e := mkApp4 (mkConst ``Compact3.Vec.joinMask4) w (lit a) (lit c) e
   let mut m : Std.HashMap Nat Nat := {}
   m := m.insert none' off
   let mut t := 0
@@ -474,9 +474,9 @@ elab "#k3g0vec_worker " it:num j0:num count:num : command => liftTermElabM do
         let x := (tk >>> 33) % 2^23
         us3 := us3.push (.inr (tk%64+2048*depth,(tk >>> 6)%32,if y == 0x3fffff then none' else y,if x == 0x7fffff then none' else x))
     let y0 := if yn.isEmpty then none' else 0
-    let (yT,yP,yc,yr) := ysmallLeaf (QN (i+1)) (mkApp (cst (nm "zero4")) (lit (i+1))) (mkBVar 1) yn yv yl 40
+    let (yT,yP,yc,yr) := ysmallLeaf (QN (i+1)) (mkApp (cst (nm "zero4")) (lit (i+1))) (mkBVar 1) yn yv yl 6
       ((us3.filterMap fun | .inr (_,_,y,_) => some y | _ => none) ++ #[y0,y0])
-    let (sT,sP,sc',sr) := smallLeaf (QS i) (mkApp (mkConst ``FewK3G0P0.Fleet.scatZero) (lit i)) (mkBVar 0) sn sv sl 40
+    let (sT,sP,sc',sr) := smallLeaf (QS i) (mkApp (mkConst ``FewK3G0P0.Fleet.scatZero) (lit i)) (mkBVar 0) sn sv sl 6
       (us3.filterMap fun | .inr (_,_,_,x) => some x | _ => none)
     let mut tk : Array Nat := #[]
     for x in us3 do

@@ -35,8 +35,8 @@ def p13 (x : ℤ) : ℝ := if -21 ≤ x ∧ x ≤ 21 then (p13N (x+21).toNat:ℝ
 def pm13N (i : ℕ) : ℕ := [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6021, 0, 358, 6021, 0, 318, 0, 682, 0, 0, 0, 1996, 0, 1712, 0, 1627, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0].getD i 0
 def pm13 (x : ℤ) : ℝ := if -21 ≤ x ∧ x ≤ 21 then (pm13N (x+21).toNat:ℝ)/10^6 else 0
 def floorRows : ℝ :=
-  Pair.m0 spacing*((63766700056+63782311176+63782297342)/(3*10^11)-mass0*PhaseLift.err stepSize)+
-  Pair.m1 spacing*((63059246981+63076642462+63078904390)/(3*10^11)-mass1*PhaseLift.err stepSize)-coef*stepSize^2/54
+  Pair.m0 spacing*((63765900056+63781511176+63781497342)/(3*10^11)-mass0*PhaseLift.err stepSize)+
+  Pair.m1 spacing*((62969246981+62986642462+62988904390)/(3*10^11)-mass1*PhaseLift.err stepSize)-coef*stepSize^2/54
 def mainScale : ℝ := dilation^2*PhaseLift.eta stepSize dilation 5
 def penalty : ℝ := Projected.delta stepSize dilation 5 center young weight
 def shiftCost : ℝ := Projected.debit (25/100 : ℝ) stepSize dilation 5 center young weight
@@ -95,12 +95,12 @@ theorem flip13 (j : ℤ) : pm13 (-j) = p13 j := by
 
 /-- The 6 finite row statements give the row floor. -/
 theorem floor_bound {R : ℝ → ℝ} (hr : Regular R)
-    (h0_0 : BothTest 28 4 coef stepSize 0 w p0 R mass0 63766700056)
-    (h0_13 : BothTest 28 4 coef stepSize (1/3) w p13 R mass0 63782311176)
-    (h0_m13 : BothTest 28 4 coef stepSize (-1/3) w pm13 R mass0 63782297342)
-    (h1_0 : BothTest 28 4 coef stepSize 0 v p0 R mass1 63059246981)
-    (h1_13 : BothTest 28 4 coef stepSize (1/3) v p13 R mass1 63076642462)
-    (h1_m13 : BothTest 28 4 coef stepSize (-1/3) v pm13 R mass1 63078904390) :
+    (h0_0 : BothTest 28 4 coef stepSize 0 w p0 R mass0 63765900056)
+    (h0_13 : BothTest 28 4 coef stepSize (1/3) w p13 R mass0 63781511176)
+    (h0_m13 : BothTest 28 4 coef stepSize (-1/3) w pm13 R mass0 63781497342)
+    (h1_0 : BothTest 28 4 coef stepSize 0 v p0 R mass1 62969246981)
+    (h1_13 : BothTest 28 4 coef stepSize (1/3) v p13 R mass1 62986642462)
+    (h1_m13 : BothTest 28 4 coef stepSize (-1/3) v pm13 R mass1 62988904390) :
     floorRows ≤ average coef dilation stepSize R := by
   obtain ⟨hh,_,hb,_,_,_,ht,_,he,hD,hu,_⟩ := parameters
   have hc : 0 < coef := by unfold coef; positivity

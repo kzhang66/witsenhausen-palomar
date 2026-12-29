@@ -1,6 +1,6 @@
 module
 public import WitsBounds.FewK3G1P0Base
-public import WitsBounds.Z3CpScat
+public import WitsBounds.Mask3
 @[expose] public section
 /- Kaiqing Zhang, AI-assisted. The page theorems for one grid. -/
 namespace ContactsV3.Row.FewK3G1P0.Fleet
@@ -47,12 +47,12 @@ theorem blocks_end (v : Nat) : BlocksOK v 0 [] := rfl
 theorem scatPage {i v : Nat} {ps : List Nat} {fs : List Blk} (hi : Nat.blt i 55 = true)
     (hv : Nat.beq v (P i) = true)
     (hps : wordsB P i 0 ps = true) (hfs : BlocksOK v 25 fs) (T N nr fuel : Nat)
-    (ok : spageOK 3 2890000000 T N nr fuel ps fs = true) : AllR (SOb grid i) (.leaf N) := by
+    (ok : spageF 3 2890000000 T N nr fuel ps fs = true) : AllR (SOb grid i) (.leaf N) := by
   have hi' : i < 55 := le_of_blt hi
   have hv' := Nat.eq_of_beq_eq_true hv
   refine spage_sound (P := P) (fun j hj => allStreams j (Nat.lt_of_le_of_lt hj hi')) (by decide +kernel)
     (by decide +kernel) (by decide +kernel) (by decide +kernel) (by decide +kernel)
-    (words_ok ps 0 hps) (hv' ▸ hfs) ok
+    (words_ok ps 0 hps) (hv' ▸ hfs) ((spageF_eq ..).symm.trans ok)
 
 theorem nodePage {i mv : Nat} {rows YT ST : PT} (hi : Nat.blt i 55 = true)
     (hmv : Nat.beq mv (movement grid i 53) = true) (hrow : rowsCheck grid links i rows = true)

@@ -39,7 +39,7 @@ theorem page4 {i : Nat} {rows : PT} {YT : YT4} {ST : PT}
     (hi : Nat.blt i 55 = true) (hr : rows4 i rows = true)
     (hY : AllY (Q4 (i+1)) YT) (hS : AllR (SOb grid i) ST)
     (vs y T N n : Nat) (hv : entry4 i vs (vl (YT.rd y)) = true)
-    (ok : vPage YT ST rows 53 KF ON 5 vs y T N n = true) :
+    (ok : vPageF YT ST rows 53 KF ON 5 vs y T N n = true) :
     AllY (Q4 i) (.leaf N) := by
   have hi' : i < 55 := le_of_blt hi
   simp only [rows4,Bool.and_eq_true] at hr
@@ -48,6 +48,7 @@ theorem page4 {i : Nat} {rows : PT} {YT : YT4} {ST : PT}
   obtain ⟨⟨⟨⟨hfit,e0⟩,e1⟩,e2⟩,e3⟩ := hv
   have hs : ∀ r, r < 4 → Packed4.ln vs r < 2^47 :=
     fun r hr => le_of_blt (upto_spec hfit r hr)
+  have ok := (vPageF_eq ..).symm.trans ok
   intro k
   refine ⟨?_,?_,?_,?_⟩
   · exact vPage_sound (by decide : 0 < 4) const hi'

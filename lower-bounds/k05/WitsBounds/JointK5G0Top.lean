@@ -66,39 +66,27 @@ public import WitsBounds.JointK5G0W63
 public import WitsBounds.JointK5G0W64
 public import WitsBounds.JointK5G0W65
 public import WitsBounds.JointK5G0W66
-public import WitsBounds.JointK5G0W67
-public import WitsBounds.JointK5G0W68
-public import WitsBounds.JointK5G0W69
-public import WitsBounds.JointK5G0W70
-public import WitsBounds.JointK5G0W71
-public import WitsBounds.JointK5G0W72
-public import WitsBounds.JointK5G0W73
-public import WitsBounds.JointK5G0W74
-public import WitsBounds.JointK5G0W75
-public import WitsBounds.JointK5G0W76
-public import WitsBounds.JointK5G0W77
-public import WitsBounds.JointK5G0W78
 public import WitsBounds.Select45
 @[expose] public section
-#k5g0vec_layer 56 649
-#k5g0vec_layer 55 677
-#k5g0vec_layer 54 654
-#k5g0vec_layer 53 626
-#k5g0vec_layer 52 601
-#k5g0vec_layer 51 576
-#k5g0vec_layer 50 553
-#k5g0vec_layer 49 528
-#k5g0vec_layer 48 503
-#k5g0vec_layer 47 477
-#k5g0vec_layer 46 452
+#k5g0vec_layer 56 68
+#k5g0vec_layer 55 143
+#k5g0vec_layer 54 229
+#k5g0vec_layer 53 323
+#k5g0vec_layer 52 406
+#k5g0vec_layer 51 463
+#k5g0vec_layer 50 493
+#k5g0vec_layer 49 499
+#k5g0vec_layer 48 490
+#k5g0vec_layer 47 473
+#k5g0vec_layer 46 451
 #k5g0vec_layer 45 429
-#k5g0vec_layer 44 407
-#k5g0vec_layer 43 385
-#k5g0vec_layer 42 365
-#k5g0vec_layer 41 346
-#k5g0vec_layer 40 328
+#k5g0vec_layer 44 408
+#k5g0vec_layer 43 386
+#k5g0vec_layer 42 366
+#k5g0vec_layer 41 347
+#k5g0vec_layer 40 329
 #k5g0vec_layer 39 311
-#k5g0vec_layer 38 294
+#k5g0vec_layer 38 295
 #k5g0vec_layer 37 279
 #k5g0vec_layer 36 264
 #k5g0vec_layer 35 250
@@ -107,10 +95,10 @@ public import WitsBounds.Select45
 #k5g0vec_layer 32 210
 #k5g0vec_layer 31 197
 #k5g0vec_layer 30 185
-#k5g0vec_layer 29 173
+#k5g0vec_layer 29 174
 #k5g0vec_layer 28 163
 #k5g0vec_layer 27 153
-#k5g0vec_layer 26 142
+#k5g0vec_layer 26 143
 #k5g0vec_layer 25 131
 #k5g0vec_layer 24 119
 #k5g0vec_layer 23 107
@@ -126,14 +114,14 @@ public import WitsBounds.Select45
 #k5g0vec_layer 13 23
 #k5g0vec_layer 12 19
 #k5g0vec_layer 11 18
-#k5g0vec_layer 10 17
-#k5g0vec_layer 9 15
-#k5g0vec_layer 8 12
-#k5g0vec_layer 7 9
-#k5g0vec_layer 6 6
-#k5g0vec_layer 5 5
-#k5g0vec_layer 4 3
-#k5g0vec_layer 3 2
+#k5g0vec_layer 10 16
+#k5g0vec_layer 9 14
+#k5g0vec_layer 8 11
+#k5g0vec_layer 7 8
+#k5g0vec_layer 6 5
+#k5g0vec_layer 5 3
+#k5g0vec_layer 4 2
+#k5g0vec_layer 3 1
 #k5g0vec_layer 2 1
 #k5g0vec_layer 1 1
 #k5g0vec_layer 0 1
@@ -203,22 +191,22 @@ end ContactsV3.Row.FewK5G0P0.Fleet.V4
 open Four.Row ContactsV3.Row.Compact5 ContactsV3.Row.Compact5.Vec
 namespace ContactsV3.Row.FewK5G0P0.Fleet
 theorem compactRoot (xs : List Nat) (p : Four.Row.Legal grid 0 [] xs) :
-    63766700056 ≤ ContactsV3.Row.cost grid links 0 [] xs := by
-  exact top4 (g := grid) (l := links) (j := 0) (goal := 63766700056)
+    63765900056 ≤ ContactsV3.Row.cost grid links 0 [] xs := by
+  exact top4 (g := grid) (l := links) (j := 0) (goal := 63765900056)
     (t := _root_.ContactsV3.Row.FewK5G0P0.Fleet.V4.NT0) (fun k => (_root_.ContactsV3.Row.FewK5G0P0.Fleet.V4.allFour k).1.2)
     (by decide +kernel) (by decide +kernel) xs p
 end ContactsV3.Row.FewK5G0P0.Fleet
 namespace ContactsV3.Row.FewK5G0P13.Fleet
 theorem compactRoot (xs : List Nat) (p : Four.Row.Legal grid 0 [] xs) :
-    63782311176 ≤ ContactsV3.Row.cost grid links 0 [] xs := by
-  exact top4 (g := grid) (l := links) (j := 1) (goal := 63782311176)
+    63781511176 ≤ ContactsV3.Row.cost grid links 0 [] xs := by
+  exact top4 (g := grid) (l := links) (j := 1) (goal := 63781511176)
     (t := _root_.ContactsV3.Row.FewK5G0P0.Fleet.V4.NT0) (fun k => (_root_.ContactsV3.Row.FewK5G0P0.Fleet.V4.allFour k).2.1.2)
     (by decide +kernel) (by decide +kernel) xs p
 end ContactsV3.Row.FewK5G0P13.Fleet
 namespace ContactsV3.Row.FewK5G0PM13.Fleet
 theorem compactRoot (xs : List Nat) (p : Four.Row.Legal grid 0 [] xs) :
-    63782297342 ≤ ContactsV3.Row.cost grid links 0 [] xs := by
-  exact top4 (g := grid) (l := links) (j := 2) (goal := 63782297342)
+    63781497342 ≤ ContactsV3.Row.cost grid links 0 [] xs := by
+  exact top4 (g := grid) (l := links) (j := 2) (goal := 63781497342)
     (t := _root_.ContactsV3.Row.FewK5G0P0.Fleet.V4.NT0) (fun k => (_root_.ContactsV3.Row.FewK5G0P0.Fleet.V4.allFour k).2.2.1.2)
     (by decide +kernel) (by decide +kernel) xs p
 end ContactsV3.Row.FewK5G0PM13.Fleet

@@ -8,8 +8,8 @@ public import WitsBounds.C3FewEnd
 namespace ContactsV3.Row.FewK4G1P0
 open ContactsV3.Few.K4
 
-theorem fromRoot (root : ∀ xs, Four.Row.Legal grid 0 [] xs → 45785894141 ≤ ContactsV3.Row.cost grid links 0 [] xs) :
-    ContactsV3.Few.Table 28 4 coef stepSize 0 v p0 45785894141 :=
+theorem fromRoot (root : ∀ xs, Four.Row.Legal grid 0 [] xs → 44685894141 ≤ ContactsV3.Row.cost grid links 0 [] xs) :
+    ContactsV3.Few.Table 28 4 coef stepSize 0 v p0 44685894141 :=
   ⟨⟨grid, links, rfl, rfl, fees, masses, root⟩⟩
 
 end ContactsV3.Row.FewK4G1P0
