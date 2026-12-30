@@ -2,7 +2,7 @@
 
 **This folder is a migration to Lean 4.36, made for registration in Palomar. It contains no new results.**
 The main Lean development is [assets/Lean](https://github.com/kzhang66/kzhang66.github.io/tree/master/assets/Lean),
-in Lean 4.19. It is the one that the paper links to, and it already proves
+in Lean 4.19. It already proves
 [the same bounds](https://github.com/kzhang66/kzhang66.github.io/tree/master/assets/Lean/other-parameter-lower-bounds).
 
 At $\sigma=5$ and four further effort weights $k$, the optimal cost $J^\star$ over all admissible pairs of

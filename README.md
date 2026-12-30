@@ -6,7 +6,7 @@
 
 **This repository is a migration to Lean 4.36, made for registration in Palomar. It contains no new results.**
 The main Lean development is [assets/Lean](https://github.com/kzhang66/kzhang66.github.io/tree/master/assets/Lean),
-in Lean 4.19. It is the one that the paper links to, and it already proves
+in Lean 4.19. It already proves
 [the results stated here](https://github.com/kzhang66/kzhang66.github.io/tree/master/assets/Lean).
 
 This repository states and proves the numbered results of Sections 2–5 of *A Constructive

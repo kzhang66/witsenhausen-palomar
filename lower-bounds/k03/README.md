@@ -4,7 +4,7 @@
 
 **This folder is a migration to Lean 4.36, made for registration in Palomar. It contains no new results.**
 The main Lean development is [assets/Lean](https://github.com/kzhang66/kzhang66.github.io/tree/master/assets/Lean),
-in Lean 4.19. It is the one that the paper links to, and it already proves
+in Lean 4.19. It already proves
 [the same bound](https://github.com/kzhang66/kzhang66.github.io/tree/master/assets/Lean/other-parameter-lower-bounds).
 
 For effort weight $k=3/10$ and standard deviation $\sigma=5$, the infimum of the cost over all admissible
