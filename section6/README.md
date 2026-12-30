@@ -1,6 +1,6 @@
 # The optimal cost at the classical parameters, in Lean 4
 
-[Paper](https://github.com/kzhang66/kzhang66.github.io/blob/fa45a5cc616ef5d317e7a691380f3e1f3716d66f/assets/Witsenhausen-Counterexample/main.pdf) ·
+[Paper](https://kzhang66.github.io/assets/Witsenhausen-Counterexample/main.pdf) ·
 [doi:10.5281/zenodo.25402366](https://doi.org/10.5281/zenodo.25402366) ·
 [Statements](BenchmarkChallenge.lean) · [Proofs](BenchmarkSolution.lean) · [Metadata](formalization.yaml)
 
@@ -15,11 +15,6 @@ that precedes it. The parameters are $k=1/5$ and $\sigma=5$. The results of Sect
 $k,\sigma>0$, are in the [root of this repository](../README.md) and registered as
 [PALOMAR-2026-12-23-000013](https://palomar-registry.org/entry?id=PALOMAR-2026-12-23-000013). Both
 parts formalize the same paper and use the same definitions.
-
-The formal proof of this part was completed after version 14 of the paper. Before Theorem 6.1 and in
-Appendix E, version 14 still says that the Lean proofs of the sharper lower bound, the jump locations
-and the action estimates assume numerical inequalities and structural bounds. These assumptions are
-now proved in Lean, and the theorems below have none. Their bounds are the printed ones.
 
 ## What is proved
 

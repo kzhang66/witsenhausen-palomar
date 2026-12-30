@@ -38,7 +38,7 @@ sources:
       - "Kaiqing Zhang"
     id: "doi:10.5281/zenodo.25402366"
     type: "paper"
-    location: "https://github.com/kzhang66/kzhang66.github.io/blob/fa45a5cc616ef5d317e7a691380f3e1f3716d66f/assets/Witsenhausen-Counterexample/main.pdf"
+    location: "https://kzhang66.github.io/assets/Witsenhausen-Counterexample/main.pdf"
     relationship: "formalizes"
     note: >-
       Preprint, version 14 of December 18, 2026. The compared statements are its numbered results in
@@ -144,8 +144,8 @@ fidelity:
     with finite second moment. The pointwise properties of optimal signals are stated for
     right-continuous versions. Lemma 2.2 is
     stated for optimal signals, without its remark on the receivers of other signals. Theorem 4.3 takes
-    the limits along arbitrary sequences of parameters. Theorem 5.1 allows signals that are not sorted,
-    and Theorems 5.1, 5.2 and 5.4 treat every mean square limit of asymptotically optimal signals.
+    the limits along arbitrary sequences of parameters. Theorems 5.1,
+    5.2 and 5.4 treat every mean square limit of asymptotically optimal signals.
 
 review:
   status: "agent-reviewed"

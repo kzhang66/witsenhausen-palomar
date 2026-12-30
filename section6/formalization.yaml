@@ -32,14 +32,11 @@ sources:
       - "Kaiqing Zhang"
     id: "doi:10.5281/zenodo.25402366"
     type: "paper"
-    location: "https://github.com/kzhang66/kzhang66.github.io/blob/fa45a5cc616ef5d317e7a691380f3e1f3716d66f/assets/Witsenhausen-Counterexample/main.pdf"
+    location: "https://kzhang66.github.io/assets/Witsenhausen-Counterexample/main.pdf"
     relationship: "formalizes"
     note: >-
       Preprint, version 14 of December 18, 2026. The compared statements are Theorem 6.1, Eq. (6.3) and
-      the table of jumps in Section 6.3. The formal proof of this part was completed after version 14.
-      Before Theorem 6.1 and in Appendix E, version 14 still says that the Lean proofs of the sharper
-      lower bound, the jump locations and the action estimates assume numerical inequalities and
-      structural bounds. The present proofs have no such assumptions. The first entry, PALOMAR-2026-12-23-000013, treats Sections 2-5 of the same paper.
+      the table of jumps in Section 6.3. The first entry, PALOMAR-2026-12-23-000013, treats Sections 2-5 of the same paper.
     author_endorsement: "participated"
   - title: "A counterexample in stochastic optimum control"
     authors:

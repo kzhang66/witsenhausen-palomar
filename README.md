@@ -1,6 +1,6 @@
 # A constructive solution to Witsenhausen's counterexample in Lean 4
 
-[Paper](https://github.com/kzhang66/kzhang66.github.io/blob/fa45a5cc616ef5d317e7a691380f3e1f3716d66f/assets/Witsenhausen-Counterexample/main.pdf) ·
+[Paper](https://kzhang66.github.io/assets/Witsenhausen-Counterexample/main.pdf) ·
 [doi:10.5281/zenodo.25402366](https://doi.org/10.5281/zenodo.25402366) ·
 [Statements](Challenge.lean) · [Proofs](Solution.lean) · [Metadata](formalization.yaml)
 
