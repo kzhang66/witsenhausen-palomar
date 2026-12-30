@@ -2,7 +2,7 @@
 
 [Statement](Challenge.lean) · [Proof](Solution.lean) · [Metadata](formalization.yaml)
 
-**These Lean proofs were completed earlier, in our main development
+**The Lean proofs of these results are already complete in our main development
 [assets/Lean](https://github.com/kzhang66/kzhang66.github.io/tree/master/assets/Lean), in Lean 4.19.
 This folder migrates them to Lean 4.36 for registration in Palomar. It contains no new results.**
 The main development already proves [the same bound](https://github.com/kzhang66/kzhang66.github.io/tree/master/assets/Lean/other-parameter-lower-bounds).
