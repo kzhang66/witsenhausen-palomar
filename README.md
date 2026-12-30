@@ -4,10 +4,10 @@
 [doi:10.5281/zenodo.25402366](https://doi.org/10.5281/zenodo.25402366) ·
 [Statements](Challenge.lean) · [Proofs](Solution.lean) · [Metadata](formalization.yaml)
 
-**This repository is a migration to Lean 4.36, made for registration in Palomar. It contains no new results.**
-The main Lean development is [assets/Lean](https://github.com/kzhang66/kzhang66.github.io/tree/master/assets/Lean),
-in Lean 4.19. It already proves
-[the results stated here](https://github.com/kzhang66/kzhang66.github.io/tree/master/assets/Lean).
+**These Lean proofs were completed earlier, in our main development
+[assets/Lean](https://github.com/kzhang66/kzhang66.github.io/tree/master/assets/Lean), in Lean 4.19.
+This repository migrates them to Lean 4.36 for registration in Palomar. It contains no new results.**
+The main development already proves [the results stated here](https://github.com/kzhang66/kzhang66.github.io/tree/master/assets/Lean).
 
 This repository states and proves the numbered results of Sections 2–5 of *A Constructive
 Solution to Witsenhausen's Counterexample* (v14, December 18, 2026) in Lean 4 with Mathlib. The
@@ -90,7 +90,8 @@ theorems of Section 3 hold for the same outputs.
 ## The classical parameters
 
 Theorem 6.1 of the paper and the table of jumps in Section 6.3 have their own statements,
-[section6/BenchmarkChallenge.lean](section6/BenchmarkChallenge.lean), and their own registry entry.
+[section6/BenchmarkChallenge.lean](section6/BenchmarkChallenge.lean). For the registry they have a repository
+of their own, [witsenhausen-classical](https://github.com/kzhang66/witsenhausen-classical).
 Let $\iota$ be the explicit signal of the paper, with nine polynomial branches on $(0,70.5)$, together
 with its fitted receiver. At $k=1/5$ and $\sigma=5$, the following holds for the optimal cost $J^\star$
 over all pairs of Borel functions with finite cost.

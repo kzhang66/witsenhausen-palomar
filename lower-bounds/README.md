@@ -1,9 +1,9 @@
 # Lower bounds at other effort weights, in Lean 4
 
-**This folder is a migration to Lean 4.36, made for registration in Palomar. It contains no new results.**
-The main Lean development is [assets/Lean](https://github.com/kzhang66/kzhang66.github.io/tree/master/assets/Lean),
-in Lean 4.19. It already proves
-[the same bounds](https://github.com/kzhang66/kzhang66.github.io/tree/master/assets/Lean/other-parameter-lower-bounds).
+**These Lean proofs were completed earlier, in our main development
+[assets/Lean](https://github.com/kzhang66/kzhang66.github.io/tree/master/assets/Lean), in Lean 4.19.
+This folder migrates them to Lean 4.36 for registration in Palomar. It contains no new results.**
+The main development already proves [the same bounds](https://github.com/kzhang66/kzhang66.github.io/tree/master/assets/Lean/other-parameter-lower-bounds).
 
 At $\sigma=5$ and four further effort weights $k$, the optimal cost $J^\star$ over all admissible pairs of
 Borel control laws has the following strict lower bounds.
