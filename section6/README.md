@@ -1,6 +1,6 @@
 # The optimal cost at the classical parameters, in Lean 4
 
-[Paper](https://kzhang66.github.io/assets/Witsenhausen-Counterexample/main.pdf) ·
+[Paper](https://kzhang66.github.io/witsenhausen.pdf) ·
 [doi:10.5281/zenodo.25402366](https://doi.org/10.5281/zenodo.25402366) ·
 [Statements](BenchmarkChallenge.lean) · [Proofs](BenchmarkSolution.lean) · [Metadata](formalization.yaml)
 
