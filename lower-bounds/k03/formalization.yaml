@@ -23,8 +23,8 @@ sources:
   - title: "A strict lower bound for Witsenhausen's counterexample at k = 0.3"
     authors:
       - "Kaiqing Zhang"
-    type: "original-proof"
-    relationship: "other"
+    type: "other"
+    relationship: "adapts"
     location: "https://github.com/kzhang66/kzhang66.github.io/tree/af9f5f8ad20434c203cd310f21d489d871237d27/assets/Lean/other-parameter-lower-bounds"
     note: >-
       The earlier Lean 4.19 development at this location proves the same lower bound. This version uses
@@ -51,6 +51,12 @@ sources:
     note: >-
       Introduces the problem.
 related_formalizations:
+  - id: "https://github.com/kzhang66/kzhang66.github.io/tree/af9f5f8ad20434c203cd310f21d489d871237d27/assets/Lean/other-parameter-lower-bounds"
+    relationship: "adapts"
+    note: >-
+      The earlier Lean 4.19 development, which proves the same lower bound.
+      This entry ports the result to Lean 4.36 and revises the proof: it
+      uses revised prices and phase averages and proves the bound directly without the classical lower bound.
   - id: "https://palomar-registry.org/entry?id=PALOMAR-2026-12-23-000013"
     relationship: "builds-on"
     note: >-
